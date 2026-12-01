@@ -57,25 +57,25 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b0f24bb1878ab7c820329ef?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
 | **[Climate First Bank](https://climatefirstbank.com)** | **[Business Strategy and Analytics Intern](https://jobright.ai/jobs/info/6b0f19c27e6652edfa94ed61?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 01 |
+| **[Fortrea](https://www.fortrea.com)** | **[Business Operations & Analytics Intern - Summer 2027 (Durham, NC)](https://jobright.ai/jobs/info/6b0eb74a8da39f9dd1b92bb5?utm_campaign=1067&utm_source=git)** | Durham, NC, United States | Remote | Dec 01 |
 | **[Volvo Group](http://www.volvogroup.com)** | **[Intern: Business Control (Spring 2027)](https://jobright.ai/jobs/info/6b0ef9d7b92357529f91f864?utm_campaign=1067&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 01 |
 | **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 01 |
 | **[iHeartMedia](http://iheartmedia.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b0e770ffdad843b97fdd0b3?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
 | **[Meta](https://www.meta.com)** | **[Business Analytics, Intern](https://jobright.ai/jobs/info/6b0dd72539539c788e6dc70b?utm_campaign=1067&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 01 |
 | **[SPX Technologies](http://www.spx.com)** | **[Business Analytics Intern Job Details / our team](https://jobright.ai/jobs/info/6b05c4c20a025d0ca4ff54bc?utm_campaign=1067&utm_source=git)** | Burr Ridge, IL, United States | Hybrid | Dec 01 |
 | **[QTS Data Centers](http://www.qtsdatacenters.com)** | **[Summer 2027 Internship: Process Analytics - Technology Delivery Team](https://jobright.ai/jobs/info/6b0ee035b92357529f91e8b3?utm_campaign=1067&utm_source=git)** | Suwanee, GA, United States | On Site | Nov 30 |
-| **[Fortrea](https://www.fortrea.com)** | **[Business Operations & Analytics Intern - Summer 2027 (Durham, NC)](https://jobright.ai/jobs/info/6b0eb74a8da39f9dd1b92bb5?utm_campaign=1067&utm_source=git)** | Durham, NC, United States | Remote | Nov 30 |
+| **[Lennar](http://lennar.com)** | **[Intern - Business Analyst](https://jobright.ai/jobs/info/6b0f29e2f9455b0083abf1c1?utm_campaign=1067&utm_source=git)** | San Antonio, TX, United States | On Site | Nov 30 |
 | **[TMX Group](http://www.tmx.com)** | **[Student Intern, Business Technology Analyst](https://jobright.ai/jobs/info/6b0dea034ecd54c2a7ecc2ef?utm_campaign=1067&utm_source=git)** | Toronto, Ontario, Canada | Hybrid | Nov 30 |
 | **[Signet Jewelers](http://www.signetjewelers.com)** | **[Business Analyst/Project Coordinator Intern](https://jobright.ai/jobs/info/6b0df665f91499900ee5b306?utm_campaign=1067&utm_source=git)** | Greater Cleveland, United States | Hybrid | Nov 30 |
 | ↳ | **[Business Analyst Intern (Remote)](https://jobright.ai/jobs/info/6b0dea602899ca384738b960?utm_campaign=1067&utm_source=git)** | Akron, OH, United States | Remote | Nov 30 |
 | **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://jobright.ai/jobs/info/6b0da6444ecd54c2a7ec969c?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://jobright.ai/jobs/info/6b0da6444ecd54c2a7ec969d?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
 | ↳ | **[Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0da65bc5b0bc482623d334?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
-| **[BMO](http://www.bmo.com)** | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0da6324ecd54c2a7ec967e?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
+| **[BMO](http://www.bmo.com)** | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0da6432899ca3847388bfe?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
 | ↳ | **[Business Communications and Digital Intern, GAM, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0dd404c5b0bc482623eed9?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
-| ↳ | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0da6432899ca3847388bfe?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
+| ↳ | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0da6324ecd54c2a7ec967e?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
 | **[Sandhills Global](https://www.sandhills.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6aa3e8b4422289703bd64019?utm_campaign=1067&utm_source=git)** | Lincoln, NE, United States | On Site | Nov 29 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Inventory Management Internship (Summer 2027)](https://jobright.ai/jobs/info/6a99d34e1388387060590ab9?utm_campaign=1067&utm_source=git)** | Dublin, OH, United States | On Site | Nov 28 |
 | **[Albertsons Companies](https://www.albertsonscompanies.com/)** | **[2027 Summer Business Internship](https://jobright.ai/jobs/info/6a8f8a6aa19886486675de04?utm_campaign=1067&utm_source=git)** | Itasca, IL, United States | On Site | Nov 28 |
@@ -105,5 +105,4 @@ For a complete list, click the following sortable link below:
 | **[SAP](https://www.sap.com)** | **[SAP iXp Intern - Business Transformation](https://jobright.ai/jobs/info/6b075cbe6c5083822fdc8eb9?utm_campaign=1067&utm_source=git)** | Newtown Square, PA, United States | On Site | Nov 25 |
 | **[ASARCO](https://asarco.com)** | **[Business Improvement Intern](https://jobright.ai/jobs/info/6b0ef3239494bbeafd9aed12?utm_campaign=1067&utm_source=git)** | Kearny, Arizona, United States | On Site | Nov 25 |
 | **[Nucor Corporation](http://www.nucor.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6b07157508b131a5c657797b?utm_campaign=1067&utm_source=git)** | Rock Hill, SC, United States | On Site | Nov 25 |
-| **[HUB International](https://www.hubinternational.com)** | **[Associate Business Analyst Intern](https://jobright.ai/jobs/info/6b0612f1dbad4c4bd25040f7?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Nov 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
