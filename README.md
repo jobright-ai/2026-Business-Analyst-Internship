@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1062440e58d1ef57a42411?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 02 |
 | **[Aether Field](https://www.linkedin.com/company/108607800)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b105cfd2359c0f0a54eaf0d?utm_campaign=1067&utm_source=git)** | Richmond, VA, United States | On Site | Dec 02 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6b105bda6aaa284d4e2014e2?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 02 |
 | **[Focus Loom](https://www.linkedin.com/company/106102351)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b105bca0e58d1ef57a41e17?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 02 |
@@ -81,9 +82,9 @@ For a complete list, click the following sortable link below:
 | **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://jobright.ai/jobs/info/6b0da6444ecd54c2a7ec969c?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://jobright.ai/jobs/info/6b0da6444ecd54c2a7ec969d?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
 | ↳ | **[Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0da65bc5b0bc482623d334?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
-| **[BMO](http://www.bmo.com)** | **[Business Communications and Digital Intern, GAM, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0dd404c5b0bc482623eed9?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
+| **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
+| ↳ | **[Business Communications and Digital Intern, GAM, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0dd404c5b0bc482623eed9?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
 | ↳ | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0da6432899ca3847388bfe?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 29 |
 | ↳ | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b0da6324ecd54c2a7ec967e?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Nov 29 |
 | **[Sandhills Global](https://www.sandhills.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6aa3e8b4422289703bd64019?utm_campaign=1067&utm_source=git)** | Lincoln, NE, United States | On Site | Nov 29 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Inventory Management Internship (Summer 2027)](https://jobright.ai/jobs/info/6a99d34e1388387060590ab9?utm_campaign=1067&utm_source=git)** | Dublin, OH, United States | On Site | Nov 28 |
