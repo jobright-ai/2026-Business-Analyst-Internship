@@ -57,9 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Behavioral Innovations](http://www.behavioral-innovations.com/)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b11bb563e3468f6f3dba98a?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 03 |
 | **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b11aea71ea92104b5f8471a?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 03 |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b11ad1fffcc4a68edc51364?utm_campaign=1067&utm_source=git)** | Atlanta | On Site | Dec 03 |
-| **[Nexora Solutions](https://www.linkedin.com/company/74301328)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b11a6073a8d78505c9bd748?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
 | **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 IT Business Office Intern (Columbia-Hybrid)](https://jobright.ai/jobs/info/6abc28bb7119e56191cebd5a?utm_campaign=1067&utm_source=git)** | Columbia, South Carolina, United States | Remote | Dec 03 |
 | **[Chatham Financial](https://cf.com)** | **[2027 Business Intern- Kennett Square, PA](https://jobright.ai/jobs/info/6ad8d989b0725dc268dd674b?utm_campaign=1067&utm_source=git)** | Kennett Square, PA, United States | On Site | Dec 03 |
 | ↳ | **[2027 Business Intern- Centennial, CO](https://jobright.ai/jobs/info/6ae39effd7424a2a828e17ae?utm_campaign=1067&utm_source=git)** | Centennial, CO, United States | On Site | Dec 03 |
