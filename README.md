@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b11e598085aa0770a9305d7?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[Behavioral Innovations](http://www.behavioral-innovations.com/)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b11bb563e3468f6f3dba98a?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 03 |
 | **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 IT Business Office Intern (Columbia-Hybrid)](https://jobright.ai/jobs/info/6abc28bb7119e56191cebd5a?utm_campaign=1067&utm_source=git)** | Columbia, South Carolina, United States | Remote | Dec 03 |
 | **[Chatham Financial](https://cf.com)** | **[2027 Business Intern- Centennial, CO](https://jobright.ai/jobs/info/6ae39effd7424a2a828e17ae?utm_campaign=1067&utm_source=git)** | Centennial, CO, United States | On Site | Dec 03 |
