@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b12726f085aa0770a934358?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analysis and Strategy Intern (TikTok Shop - Operations Center) - 2027 Summer](https://jobright.ai/jobs/info/6a73f27ce55c73319eb19c7c?utm_campaign=1067&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | **[Yazaki North America](https://www.yii.tech)** | **[Tech Scouting Intern](https://jobright.ai/jobs/info/6b11d46059467c9f3c096b89?utm_campaign=1067&utm_source=git)** | Canton, MI, United States | On Site | Dec 03 |
 | **[Jack Henry](http://www.jackhenry.com)** | **[Technical Business Analyst Internship (Knowledge Enablement) – Summer 2027](https://jobright.ai/jobs/info/6b11f53ad9699dd7c0d90da8?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 03 |
@@ -64,11 +65,11 @@ For a complete list, click the following sortable link below:
 | **[Clarity Partners](http://claritypartners.com)** | **[Salesforce Business Analyst Internship](https://jobright.ai/jobs/info/6b11ea33085aa0770a93098c?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
 | **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6b10f5283cc7346fb0b2a9dc?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 03 |
 | **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 IT Business Office Intern (Columbia-Hybrid)](https://jobright.ai/jobs/info/6abc28bb7119e56191cebd5a?utm_campaign=1067&utm_source=git)** | Columbia, South Carolina, United States | Remote | Dec 03 |
-| **[Chatham Financial](https://cf.com)** | **[2027 Business Intern- Kennett Square, PA](https://jobright.ai/jobs/info/6ad8d989b0725dc268dd674b?utm_campaign=1067&utm_source=git)** | Kennett Square, PA, United States | On Site | Dec 03 |
-| ↳ | **[2027 Business Intern- Centennial, CO](https://jobright.ai/jobs/info/6ae39effd7424a2a828e17ae?utm_campaign=1067&utm_source=git)** | Centennial, CO, United States | On Site | Dec 03 |
+| **[Chatham Financial](https://cf.com)** | **[2027 Business Intern- Centennial, CO](https://jobright.ai/jobs/info/6ae39effd7424a2a828e17ae?utm_campaign=1067&utm_source=git)** | Centennial, CO, United States | On Site | Dec 03 |
+| ↳ | **[2027 Business Intern- Kennett Square, PA](https://jobright.ai/jobs/info/6ad8d989b0725dc268dd674b?utm_campaign=1067&utm_source=git)** | Kennett Square, PA, United States | On Site | Dec 03 |
 | **[UL Solutions](https://www.ul.com/solutions)** | **[2027 Summer Intern: Business Analyst Intern RC&S](https://jobright.ai/jobs/info/6af4bcaecbd2ee75d155cb86?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 03 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6b0773ef20135524ca72ccd7?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 03 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Business Systems Analyst](https://jobright.ai/jobs/info/6ad8ff0a950ef68d5184c91b?utm_campaign=1067&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 03 |
+| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Business Systems Analyst](https://jobright.ai/jobs/info/6ad8f70067bec1d0d9c811e7?utm_campaign=1067&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 03 |
 | **[Medpace](http://www.medpace.com)** | **[Business Systems Analyst Internship - Summer 2027](https://jobright.ai/jobs/info/6af517671b2c5dcbbcd669ce?utm_campaign=1067&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 03 |
 | **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Business Systems](https://jobright.ai/jobs/info/6af722bb41166cab75648408?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 02 |
 | **[Ededge Groups](https://ededgelearning.com)** | **[Business Analyst  Intern](https://jobright.ai/jobs/info/6b1103f121c4a2a667e954ce?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 02 |
