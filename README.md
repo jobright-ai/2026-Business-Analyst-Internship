@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Chatham Financial](https://cf.com)** | **[2027 Business Intern- Charlotte, NC](https://jobright.ai/jobs/info/6ad8d98239284cd524280db5?utm_campaign=1067&utm_source=git)** | Charlotte, North Carolina, United States | On Site | Dec 04 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Business Operations Intern - Connected Warfare](https://jobright.ai/jobs/info/6ad930db39284cd52428532a?utm_campaign=1067&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 04 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analysis and Strategy Intern (TikTok Shop - Operations Center) - 2027 Summer](https://jobright.ai/jobs/info/6a73f27ce55c73319eb19c7c?utm_campaign=1067&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | **[Yazaki North America](https://www.yii.tech)** | **[Tech Scouting Intern](https://jobright.ai/jobs/info/6b11d46059467c9f3c096b89?utm_campaign=1067&utm_source=git)** | Canton, MI, United States | On Site | Dec 03 |
