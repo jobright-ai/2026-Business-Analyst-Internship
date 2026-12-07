@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ac03f44d9621c5b28397191?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
+| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ae5387dfb2cd420ace5d90c?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
 | **[Quin Brown Management and Consulting, LLC](https://www.qbhrconsulting.com)** | **[Business Administrator Unpaid Internship](https://jobright.ai/jobs/info/6b158f04b9ba3f5e95300f5b?utm_campaign=1067&utm_source=git)** | United States | Hybrid | Dec 06 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af8ecdd5c0a9086f3613fdf?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 06 |
 | **[Ededge Groups](https://ededgelearning.com)** | **[Business Analyst  Intern](https://jobright.ai/jobs/info/6b157034b9ba3f5e95300bd8?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 06 |
@@ -71,7 +71,7 @@ For a complete list, click the following sortable link below:
 | **[Emerson](http://www.emerson.com)** | **[Business Operations Intern](https://jobright.ai/jobs/info/6abfc83c8ff3fb9b3bc78c23?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 05 |
 | **[Badger Meter](http://badgermeter.com)** | **[Business Analyst & Self-Service Adoption Intern](https://jobright.ai/jobs/info/6ada647e950ef68d51856da3?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 05 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Intern, Performance Reporting](https://jobright.ai/jobs/info/6b13be07b9c61e97cf3d0f18?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 04 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7f2d252aa6152bb6a1570?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad80b5c950ef68d5184666e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
 | **[Veradigm®](https://veradigm.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1355951d0a5ca530b431e2?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 04 |
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[HEOR Intern (Remote)](https://jobright.ai/jobs/info/6b1358ac8871bada0e2820d3?utm_campaign=1067&utm_source=git)** | Ridgefield, CT, United States | Remote | Dec 04 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 04 |
@@ -99,6 +99,7 @@ For a complete list, click the following sortable link below:
 | **[UL Solutions](https://www.ul.com/solutions)** | **[2027 Summer Intern: Business Analyst Intern RC&S](https://jobright.ai/jobs/info/6af4bcaecbd2ee75d155cb86?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 03 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6b0773ef20135524ca72ccd7?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 03 |
 | **[Medpace](http://www.medpace.com)** | **[Business Systems Analyst Internship - Summer 2027](https://jobright.ai/jobs/info/6af517671b2c5dcbbcd669ce?utm_campaign=1067&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 03 |
+| **[Celltron, Inc.](https://www.celltron.com/)** | **[Internship, Business Operations](https://jobright.ai/jobs/info/6b163a411b008128d0cd038d?utm_campaign=1067&utm_source=git)** | Galena, KS, United States | On Site | Dec 03 |
 | **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Business Systems](https://jobright.ai/jobs/info/6af722bb41166cab75648408?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 02 |
 | **[Franklin Electric](http://www.franklin-electric.com/corporate/default.aspx)** | **[Summer 2027 Global Business Strategy Development Intern](https://jobright.ai/jobs/info/6ab3ea04ef911c35dffa21b2?utm_campaign=1067&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 02 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Performance Analytics Intern](https://jobright.ai/jobs/info/6b10bd5c54b2ba99e32cc957?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 02 |
