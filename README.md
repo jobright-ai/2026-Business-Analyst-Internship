@@ -57,8 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NeighborHealth](https://www.neighborhealth.com)** | **[Senior Business Analyst](https://jobright.ai/jobs/info/6b16dfb10e5f00f17d068407?utm_campaign=1067&utm_source=git)** | Massachusetts, United States | Remote | Dec 07 |
 | **[IRP Medical](https://irpmedical.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b16d5ec1b008128d0cd2cae?utm_campaign=1067&utm_source=git)** | Lake Forest, California, United States | On Site | Dec 07 |
 | **[Costa Farms](http://www.costafarms.com)** | **[2027 Summer Internship - Analysts](https://jobright.ai/jobs/info/6aa399925c11cce360365105?utm_campaign=1067&utm_source=git)** | Miami, FL, United States | On Site | Dec 07 |
+| **[Cisco](http://www.cisco.com)** | **[Business Analyst I (Intern) United States](https://jobright.ai/jobs/info/6b16e3309f42096f7bd8fff4?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 06 |
 | **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ae5387dfb2cd420ace5d90c?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
 | **[Quin Brown Management and Consulting, LLC](https://www.qbhrconsulting.com)** | **[Business Administrator Unpaid Internship](https://jobright.ai/jobs/info/6b158f04b9ba3f5e95300f5b?utm_campaign=1067&utm_source=git)** | United States | Hybrid | Dec 06 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af8ecdd5c0a9086f3613fdf?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 06 |
@@ -73,7 +75,7 @@ For a complete list, click the following sortable link below:
 | **[Emerson](http://www.emerson.com)** | **[Business Operations Intern](https://jobright.ai/jobs/info/6abfc83c8ff3fb9b3bc78c23?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 05 |
 | **[Badger Meter](http://badgermeter.com)** | **[Business Analyst & Self-Service Adoption Intern](https://jobright.ai/jobs/info/6ada647e950ef68d51856da3?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 05 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Intern, Performance Reporting](https://jobright.ai/jobs/info/6b13be07b9c61e97cf3d0f18?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 04 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7fafb67bec1d0d9c7b1a9?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7f2d252aa6152bb6a1570?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
 | **[Veradigm®](https://veradigm.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1355951d0a5ca530b431e2?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 04 |
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[HEOR Intern (Remote)](https://jobright.ai/jobs/info/6b1358ac8871bada0e2820d3?utm_campaign=1067&utm_source=git)** | Ridgefield, CT, United States | Remote | Dec 04 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 04 |
