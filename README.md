@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Ruan Transportation Management Systems](https://www.ruan.com/)** | **[Integrated Solutions Intern - Summer 2027](https://jobright.ai/jobs/info/6aa9c69b10b1cd4f41607ce7?utm_campaign=1067&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 07 |
 | **[Proofpoint](http://www.proofpoint.com)** | **[Professional Services Operations Business Analyst Intern](https://jobright.ai/jobs/info/6b175478d3076a5cf9a9bd48?utm_campaign=1067&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 07 |
 | **[Marmon Foodservice Technologies](https://marmonfoodservice.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b172cd5b9f85466568f3eb5?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 07 |
 | **[Advantage Solutions](https://advantagesolutions.net)** | **[Daymon Business Analyst Intern](https://jobright.ai/jobs/info/6b16fe25de7588c096cae9be?utm_campaign=1067&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 07 |
@@ -66,8 +67,8 @@ For a complete list, click the following sortable link below:
 | **[Costa Farms](http://www.costafarms.com)** | **[2027 Summer Internship - Analysts](https://jobright.ai/jobs/info/6aa399925c11cce360365105?utm_campaign=1067&utm_source=git)** | Miami, FL, United States | On Site | Dec 07 |
 | **[Marmon Holdings, Inc.](http://www.marmon.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b17453a37079c74d5585e59?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
 | **[Cisco](http://www.cisco.com)** | **[Business Analyst I (Intern) United States](https://jobright.ai/jobs/info/6b16e3309f42096f7bd8fff4?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 06 |
-| **[CHS Inc.](https://www.chsinc.com)** | **[Business Systems Analyst Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b175284846376c5e53cac0d?utm_campaign=1067&utm_source=git)** | Inver Grove Heights, MN, United States | Hybrid | Dec 06 |
-| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ae5387dfb2cd420ace5d90c?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
+| **[CHS Inc.](https://www.chsinc.com)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b175284846376c5e53cac0d?utm_campaign=1067&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 06 |
+| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ac03f44d9621c5b28397191?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
 | **[Quin Brown Management and Consulting, LLC](https://www.qbhrconsulting.com)** | **[Business Administrator Unpaid Internship](https://jobright.ai/jobs/info/6b158f04b9ba3f5e95300f5b?utm_campaign=1067&utm_source=git)** | United States | Hybrid | Dec 06 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af8ecdd5c0a9086f3613fdf?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 06 |
 | **[Ededge Groups](https://ededgelearning.com)** | **[Business Analyst  Intern](https://jobright.ai/jobs/info/6b157034b9ba3f5e95300bd8?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 06 |
@@ -81,7 +82,7 @@ For a complete list, click the following sortable link below:
 | **[Emerson](http://www.emerson.com)** | **[Business Operations Intern](https://jobright.ai/jobs/info/6abfc83c8ff3fb9b3bc78c23?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 05 |
 | **[Badger Meter](http://badgermeter.com)** | **[Business Analyst & Self-Service Adoption Intern](https://jobright.ai/jobs/info/6ada647e950ef68d51856da3?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 05 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Intern, Performance Reporting](https://jobright.ai/jobs/info/6b13be07b9c61e97cf3d0f18?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 04 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7fafb67bec1d0d9c7b1a9?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7fb00e4b94611ab84ae2d?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
 | **[Veradigm®](https://veradigm.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1355951d0a5ca530b431e2?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 04 |
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[HEOR Intern (Remote)](https://jobright.ai/jobs/info/6b1358ac8871bada0e2820d3?utm_campaign=1067&utm_source=git)** | Ridgefield, CT, United States | Remote | Dec 04 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 04 |
@@ -93,7 +94,7 @@ For a complete list, click the following sortable link below:
 | **[Dairyland Power Cooperative](https://dairylandpower.com)** | **[Intern, Business Analyst (On-Site, La Crosse, WI)](https://jobright.ai/jobs/info/6b13037164a918e3999f76d5?utm_campaign=1067&utm_source=git)** | La Crosse, WI, United States | On Site | Dec 04 |
 | **[Solar Turbines](https://www.solarturbines.com)** | **[2027 Business Analyst Intern](https://jobright.ai/jobs/info/6a8fa9f90bd89e205d247619?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 04 |
 | **[Kendall Electric](https://www.kendallelectric.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6af60e18f10ae27369e162bc?utm_campaign=1067&utm_source=git)** | Portage, MI, United States | On Site | Dec 04 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Business Systems Analyst](https://jobright.ai/jobs/info/6ad8f70067bec1d0d9c811e7?utm_campaign=1067&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 04 |
+| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Business Systems Analyst](https://jobright.ai/jobs/info/6ad8ff0a950ef68d5184c91b?utm_campaign=1067&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 04 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Business Operations Intern - Connected Warfare](https://jobright.ai/jobs/info/6ad930db39284cd52428532a?utm_campaign=1067&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 04 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analysis and Strategy Intern (TikTok Shop - Operations Center) - 2027 Summer](https://jobright.ai/jobs/info/6a73f27ce55c73319eb19c7c?utm_campaign=1067&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
 | **[Yazaki North America](https://www.yii.tech)** | **[Tech Scouting Intern](https://jobright.ai/jobs/info/6b11d46059467c9f3c096b89?utm_campaign=1067&utm_source=git)** | Canton, MI, United States | On Site | Dec 03 |
@@ -123,5 +124,4 @@ For a complete list, click the following sortable link below:
 | **[Volvo Group](http://www.volvogroup.com)** | **[Intern: Business Control (Spring 2027)](https://jobright.ai/jobs/info/6b0ef9d7b92357529f91f864?utm_campaign=1067&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 01 |
 | **[ENGIE](http://www.engie.com)** | **[Performance Analytics Intern](https://jobright.ai/jobs/info/6b10baf57b95ec2d6bf95a0e?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 01 |
 | **[Climate First Bank](https://climatefirstbank.com)** | **[Business Strategy and Analytics Intern](https://jobright.ai/jobs/info/6b0f19c27e6652edfa94ed61?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 01 |
-| **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
