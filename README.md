@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1bd95e90b92e4d0cd55228?utm_campaign=1067&utm_source=git)** | Atlanta | On Site | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Business Analytics Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966249662caa721b2525?utm_campaign=1067&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Business Transformation Intern](https://jobright.ai/jobs/info/6b1b08a45eb9f35750a991a3?utm_campaign=1067&utm_source=git)** | Neenah, WI, United States | On Site | Dec 10 |
 | **[Hays Electrical Services](https://www.hayselectrical.com)** | **[Intern - Business Systems](https://jobright.ai/jobs/info/6af722bb41166cab75648408?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 10 |
@@ -79,7 +80,7 @@ For a complete list, click the following sortable link below:
 | **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1ad3ccb24cbc6d6832a56a?utm_campaign=1067&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 09 |
 | **[Carnival Corporation](http://carnivalcorp.com)** | **[Intern, Corporate IT Sourcing](https://jobright.ai/jobs/info/6afb75b0b2e06df25797485f?utm_campaign=1067&utm_source=git)** | Miami, FL, United States | On Site | Dec 09 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6afc9e16e0cdcfc91142de40?utm_campaign=1067&utm_source=git)** | Rancho Bernardo, CA, United States | On Site | Dec 09 |
-| **[Vulcan Materials Company](https://www.vulcanmaterials.com/)** | **[2027 Summer Internship- Enterprise Business Solutions](https://jobright.ai/jobs/info/6ac3af53372c01f6cd731829?utm_campaign=1067&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 09 |
+| **[Vulcan Materials Company](https://www.vulcanmaterials.com/)** | **[2027 Summer Internship- Enterprise Business Solutions](https://jobright.ai/jobs/info/6ac3af4a064da25272e0ec02?utm_campaign=1067&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 09 |
 | **[Linde](https://www.linde.com/)** | **[2027 Business / Finance Internship](https://jobright.ai/jobs/info/6adfcfa99e3e874dbfbb06fb?utm_campaign=1067&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 09 |
 | ↳ | **[2027 Business / Information Technology Internship](https://jobright.ai/jobs/info/6adfcf9d065c4e77efafbc6a?utm_campaign=1067&utm_source=git)** | Tonawanda, NY, United States | On Site | Dec 09 |
 | **[Marvell Technology](https://www.marvell.com)** | **[Business Analyst Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6b1ae47f62673928271baa60?utm_campaign=1067&utm_source=git)** | Burlington, VT, United States | On Site | Dec 08 |
@@ -89,8 +90,8 @@ For a complete list, click the following sortable link below:
 | **[Coveo](http://www.coveo.com)** | **[Business Analysis Intern, Winter 2027](https://jobright.ai/jobs/info/6b05ed5771c8f4e3660e9ebd?utm_campaign=1067&utm_source=git)** | Montréal, Quebec, Canada | Hybrid | Dec 08 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Business Research Assistant Intern](https://jobright.ai/jobs/info/6b187f506e492f1d10aaa0ec?utm_campaign=1067&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
 | **[Scoular](http://www.scoular.com/)** | **[IT Intern - Summer 2027](https://jobright.ai/jobs/info/6abbe37d7119e56191ce9a92?utm_campaign=1067&utm_source=git)** | Omaha, NE, United States | On Site | Dec 08 |
-| **[CHS Inc.](https://www.chsinc.com)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b175284846376c5e53cac0d?utm_campaign=1067&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 08 |
-| ↳ | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b1751bd37079c74d5586501?utm_campaign=1067&utm_source=git)** | Inver Grove Heights, MN, United States | Hybrid | Dec 08 |
+| **[CHS Inc.](https://www.chsinc.com)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b1751bd37079c74d5586501?utm_campaign=1067&utm_source=git)** | Inver Grove Heights, MN, United States | Hybrid | Dec 08 |
+| ↳ | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b175284846376c5e53cac0d?utm_campaign=1067&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 08 |
 | **[Madison International Realty](http://madisonint.com)** | **[Spring 2027 Business Analytics Intern (Part-Time)](https://jobright.ai/jobs/info/6b1833fc9ba6f7c1231d26ea?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[CUES Inc.](http://cuesinc.com)** | **[Business Analytics Intern](https://jobright.ai/jobs/info/6af81f8b42ae65e2c8f3adae?utm_campaign=1067&utm_source=git)** | Burr Ridge, IL, United States | Hybrid | Dec 08 |
 | **[BMW Group](http://www.bmwgroup.com)** | **[IT Business Analyst Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1a9cc2c431073053250d0b?utm_campaign=1067&utm_source=git)** | Greenville, SC, United States | On Site | Dec 07 |
@@ -118,7 +119,7 @@ For a complete list, click the following sortable link below:
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af753143ba46d7b6c1656cc?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 05 |
 | **[Badger Meter](http://badgermeter.com)** | **[Business Analyst & Self-Service Adoption Intern](https://jobright.ai/jobs/info/6ada647e950ef68d51856da3?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 05 |
 | **[ENGIE North America Inc.](http://www.engie-na.com/)** | **[Intern, Performance Reporting](https://jobright.ai/jobs/info/6b13be07b9c61e97cf3d0f18?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 04 |
-| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7fb00e4b94611ab84ae2d?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
+| **[Ryan](http://ryan.com)** | **[Summer 2027 Intern, Business Solutions](https://jobright.ai/jobs/info/6ad7fb01e4b94611ab84ae2e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 04 |
 | **[Veradigm®](https://veradigm.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1355951d0a5ca530b431e2?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 04 |
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[HEOR Intern (Remote)](https://jobright.ai/jobs/info/6b1358ac8871bada0e2820d3?utm_campaign=1067&utm_source=git)** | Ridgefield, CT, United States | Remote | Dec 04 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 04 |
