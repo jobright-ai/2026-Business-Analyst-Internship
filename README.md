@@ -124,5 +124,4 @@ For a complete list, click the following sortable link below:
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[HEOR Intern (Remote)](https://jobright.ai/jobs/info/6b1358ac8871bada0e2820d3?utm_campaign=1067&utm_source=git)** | Ridgefield, CT, United States | Remote | Dec 04 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 04 |
 | **[ENGIE](http://www.engie.com)** | **[Intern, Performance Reporting](https://jobright.ai/jobs/info/6b139688de6c72603b512b07?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 04 |
-| **[Docking Robotics](https://www.linkedin.com/company/101489811)** | **[Business Research Intern (Unpaid)](https://jobright.ai/jobs/info/6b131d697a4d7d5d6e91c8f5?utm_campaign=1067&utm_source=git)** | Daytona Beach, FL, United States | On Site | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
