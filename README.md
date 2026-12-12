@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1c680a90b92e4d0cd5757f?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 11 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 11 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Operations & Data Analytics Intern](https://jobright.ai/jobs/info/6aff90851126e09fee09163e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
@@ -112,7 +111,7 @@ For a complete list, click the following sortable link below:
 | **[Proofpoint](http://www.proofpoint.com)** | **[Professional Services Operations Business Analyst Intern](https://jobright.ai/jobs/info/6b175478d3076a5cf9a9bd48?utm_campaign=1067&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 07 |
 | **[YETI](https://www.yeti.com)** | **[Technology Business Analyst Intern](https://jobright.ai/jobs/info/6b16ff8ede7588c096caeb0c?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 07 |
 | **[The Cigna Group](https://www.cigna.com/)** | **[Business Analytics Intern](https://jobright.ai/jobs/info/6b186b636e492f1d10aa93cb?utm_campaign=1067&utm_source=git)** | Bloomfield, CT, United States | Hybrid | Dec 07 |
-| **[Marvell Technology](https://www.marvell.com)** | **[Business Analyst Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6b1aa1b833da2cbc90ec1faa?utm_campaign=1067&utm_source=git)** | Burlington, VT, United States | On Site | Dec 07 |
+| **[Marvell Technology](https://www.marvell.com)** | **[Business Analyst Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6b1a9ffb62673928271b9661?utm_campaign=1067&utm_source=git)** | Burlington, VT, United States | On Site | Dec 07 |
 | **[Cigna Healthcare](http://www.cigna.com)** | **[Business Analytics Intern](https://jobright.ai/jobs/info/6b187ab66e492f1d10aa9fd6?utm_campaign=1067&utm_source=git)** | Bloomfield, CT, United States | Hybrid | Dec 07 |
 | **[ASML](https://www.asml.com)** | **[Internship- Business Process](https://jobright.ai/jobs/info/6b185fbecba916cb1a636c58?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 07 |
 | **[Teck Resources Limited](http://www.teck.com/)** | **[Business Improvement Intern](https://jobright.ai/jobs/info/6b0aba7a5f0c27a3a3ceedc2?utm_campaign=1067&utm_source=git)** | Red Dog Mine, AK, United States | On Site | Dec 07 |
@@ -123,10 +122,10 @@ For a complete list, click the following sortable link below:
 | **[Bal Seal Engineering](http://balseal.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b17a135d3076a5cf9a9d584?utm_campaign=1067&utm_source=git)** | Lake Forest, CA, United States | On Site | Dec 07 |
 | **[Marmon Holdings, Inc.](http://www.marmon.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b17453a37079c74d5585e59?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
 | **[Cisco](http://www.cisco.com)** | **[Business Analyst I (Intern) United States](https://jobright.ai/jobs/info/6b16e3309f42096f7bd8fff4?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 06 |
-| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ae5387dfb2cd420ace5d90c?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
+| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ac03f44d9621c5b28397191?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af8ecdd5c0a9086f3613fdf?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 06 |
-| **[Autoliv](http://autoliv.com)** | **[Business Analyst / PMO Intern](https://jobright.ai/jobs/info/6a55bcc6ef22935f2e3f66b5?utm_campaign=1067&utm_source=git)** | Auburn Hills, MI, United States | On Site | Dec 06 |
-| ↳ | **[Business Analyst / PMO Intern](https://jobright.ai/jobs/info/6a078310a203b1052e43bafd?utm_campaign=1067&utm_source=git)** | 1320 Pacific Dr, Auburn Hills, Autoliv Americas - AAM, 48326, US | On Site | Dec 06 |
+| **[Autoliv](http://autoliv.com)** | **[Business Analyst / PMO Intern](https://jobright.ai/jobs/info/6a078310a203b1052e43bafd?utm_campaign=1067&utm_source=git)** | 1320 Pacific Dr, Auburn Hills, Autoliv Americas - AAM, 48326, US | On Site | Dec 06 |
+| ↳ | **[Business Analyst / PMO Intern](https://jobright.ai/jobs/info/6a55bcc6ef22935f2e3f66b5?utm_campaign=1067&utm_source=git)** | Auburn Hills, MI, United States | On Site | Dec 06 |
 | **[UPS](http://www.ups.com)** | **[Americas Region Business Analytics Summer 2027 Intern](https://jobright.ai/jobs/info/6a9702b9246d697dcee02b86?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 05 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af753143ba46d7b6c1656cc?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 05 |
 | **[Badger Meter](http://badgermeter.com)** | **[Business Analyst & Self-Service Adoption Intern](https://jobright.ai/jobs/info/6ada647e950ef68d51856da3?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 05 |
