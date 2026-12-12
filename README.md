@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Nexiora Holdings](nexioraholdings.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1da503ca2a1f46a5946fc1?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 12 |
 | **[Burlington Stores, Inc.](https://www.burlington.com/)** | **[Business Analyst Intern - Store Operations —Summer 2027](https://jobright.ai/jobs/info/6b0002e980dbbb90153930aa?utm_campaign=1067&utm_source=git)** | Burlington, Vermont, United States | Hybrid | Dec 12 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Business Management – Summer 2027 Intern](https://jobright.ai/jobs/info/6a90a6140bd89e205d24ba1f?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 12 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Industrial Performance](https://jobright.ai/jobs/info/6b1d746875a7562d0085ef5d?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
@@ -65,8 +66,8 @@ For a complete list, click the following sortable link below:
 | **[Ruan Transportation Management Systems](https://www.ruan.com/)** | **[Integrated Solutions Intern - Summer 2027](https://jobright.ai/jobs/info/6aa9c69b10b1cd4f41607ce7?utm_campaign=1067&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 12 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Federal Reserve Summer Business 2027 Internship](https://jobright.ai/jobs/info/6a8f7606d96ad228f125dd36?utm_campaign=1067&utm_source=git)** | Richmond, VA, United States | On Site | Dec 12 |
 | **[Vanderbilt Mortgage and Finance, Inc](https://www.vmf.com)** | **[Business Analytics Internship](https://jobright.ai/jobs/info/6b131e871d0a5ca530b40d77?utm_campaign=1067&utm_source=git)** | Maryville, TN, United States | On Site | Dec 11 |
-| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 11 |
-| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 11 |
 | **[Gerresheimer Querétaro](https://www.gerresheimer.com/unternehmen/standorte/queretaro-mexico)** | **[Business Analyst Intern - Digital Transformation and AI](https://jobright.ai/jobs/info/6b1cc95e90b92e4d0cd589b4?utm_campaign=1067&utm_source=git)** | Peachtree City, GA, United States | On Site | Dec 11 |
 | **[CVS Health](https://www.cvshealth.com/)** | **[Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b1c5a274818b9566e319a35?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 11 |
 | **[Daimler Truck North America](https://northamerica.daimlertruck.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6b1c8cccbe37db81c2bc8995?utm_campaign=1067&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 11 |
