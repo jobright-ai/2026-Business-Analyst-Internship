@@ -132,5 +132,4 @@ For a complete list, click the following sortable link below:
 | **[Bal Seal Engineering](http://balseal.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b17a135d3076a5cf9a9d584?utm_campaign=1067&utm_source=git)** | Lake Forest, CA, United States | On Site | Dec 07 |
 | **[Marmon Holdings, Inc.](http://www.marmon.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b17453a37079c74d5585e59?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 06 |
 | **[Cisco](http://www.cisco.com)** | **[Business Analyst I (Intern) United States](https://jobright.ai/jobs/info/6b16e3309f42096f7bd8fff4?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 06 |
-| **[Cboe Global Markets](http://www.cboe.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6ac03f44d9621c5b28397191?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 06 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
