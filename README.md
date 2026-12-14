@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[BrilliaCore](https://www.linkedin.com/company/102371702)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1ff451e336e7f922a2a9b8?utm_campaign=1067&utm_source=git)** | Richmond, VA, United States | On Site | Dec 14 |
 | **[Cisco](http://www.cisco.com)** | **[Business Analyst I (Intern) United States](https://jobright.ai/jobs/info/6b16e3309f42096f7bd8fff4?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 14 |
 | **[Scotiabank](https://www.scotiabank.com)** | **[Wealth Management - Data Analytics Internship/Co-op - Summer 2027](https://jobright.ai/jobs/info/6b1f786d5db7d5b781939245?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management, Summer Business Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f77999440b862fd95d4?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -79,7 +80,7 @@ For a complete list, click the following sortable link below:
 | **[Daimler Truck North America](https://northamerica.daimlertruck.com)** | **[Technical Business Analyst Intern](https://jobright.ai/jobs/info/6b1c8cccbe37db81c2bc8995?utm_campaign=1067&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 11 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Operations & Data Analytics Intern](https://jobright.ai/jobs/info/6aff90851126e09fee09163e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
 | **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Intern Job Details / Hatch](https://jobright.ai/jobs/info/6aecb8073967d67f6359efed?utm_campaign=1067&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6aa9b6adeff87f571fc9ae43?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6abc217fb23c6fb2b81a54f0?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
 | **[Gerresheimer](http://www.gerresheimer.com)** | **[Business Analyst Intern - Digital Transformation and AI](https://jobright.ai/jobs/info/6b1c2b41959ce4f699bfa2b4?utm_campaign=1067&utm_source=git)** | Peachtree City, Georgia, United States | Hybrid | Dec 11 |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | **[Business Systems Analyst Undergraduate Intern - 2027](https://jobright.ai/jobs/info/6ada90f154bbabbab07179ea?utm_campaign=1067&utm_source=git)** | Livermore, CA, United States | Hybrid | Dec 11 |
 | **[Laya healthcare](https://www.layahealthcare.ie)** | **[Underwriting Data & Analytics Intern](https://jobright.ai/jobs/info/6ae354e5d7424a2a828ded10?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
@@ -125,9 +126,7 @@ For a complete list, click the following sortable link below:
 | **[ACCA Careers](https://jobs.accaglobal.com/)** | **[IT Business Analyst Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1b71b3e958dcd034889ef1?utm_campaign=1067&utm_source=git)** | Greenville, SC, United States | On Site | Dec 07 |
 | **[Proofpoint](http://www.proofpoint.com)** | **[Professional Services Operations Business Analyst Intern](https://jobright.ai/jobs/info/6b175478d3076a5cf9a9bd48?utm_campaign=1067&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 07 |
 | **[The Cigna Group](https://www.cigna.com/)** | **[Business Analytics Intern](https://jobright.ai/jobs/info/6b186b636e492f1d10aa93cb?utm_campaign=1067&utm_source=git)** | Bloomfield, CT, United States | Hybrid | Dec 07 |
-| **[Marvell Technology](https://www.marvell.com)** | **[Business Analyst Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6b1a9ffb62673928271b9661?utm_campaign=1067&utm_source=git)** | Burlington, VT, United States | On Site | Dec 07 |
+| **[Marvell Technology](https://www.marvell.com)** | **[Business Analyst Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6b1aa1b833da2cbc90ec1faa?utm_campaign=1067&utm_source=git)** | Burlington, VT, United States | On Site | Dec 07 |
 | **[Cigna Healthcare](http://www.cigna.com)** | **[Business Analytics Intern](https://jobright.ai/jobs/info/6b187ab66e492f1d10aa9fd6?utm_campaign=1067&utm_source=git)** | Bloomfield, CT, United States | Hybrid | Dec 07 |
 | **[ASML](https://www.asml.com)** | **[Internship- Business Process](https://jobright.ai/jobs/info/6b185fbecba916cb1a636c58?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 07 |
-| **[Teck Resources Limited](http://www.teck.com/)** | **[Business Improvement Intern](https://jobright.ai/jobs/info/6b0aba7a5f0c27a3a3ceedc2?utm_campaign=1067&utm_source=git)** | Red Dog Mine, AK, United States | On Site | Dec 07 |
-| **[Marmon Foodservice Technologies](https://marmonfoodservice.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b172cd5b9f85466568f3eb5?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
