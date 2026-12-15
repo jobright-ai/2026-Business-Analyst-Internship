@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Business Research Assistant Intern](https://jobright.ai/jobs/info/6b187f506e492f1d10aaa0ec?utm_campaign=1067&utm_source=git)** | Louisville, KY, United States | On Site | Dec 15 |
 | **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Business Systems Intern](https://jobright.ai/jobs/info/6b04ad3058147eafa299514f?utm_campaign=1067&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Services Focus](https://jobright.ai/jobs/info/6ae78ecefb2cd420ace63371?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 15 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple Locations](https://jobright.ai/jobs/info/6b20e20822255db1d5b2d0a0?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
@@ -91,7 +92,7 @@ For a complete list, click the following sortable link below:
 | **[CVS Health](https://www.cvshealth.com/)** | **[Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b1c5a274818b9566e319a35?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 11 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Operations & Data Analytics Intern](https://jobright.ai/jobs/info/6aff90851126e09fee09163e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
 | **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Intern Job Details / Hatch](https://jobright.ai/jobs/info/6aecb8073967d67f6359efed?utm_campaign=1067&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6aa9b6adeff87f571fc9ae43?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6abc217fb23c6fb2b81a54f0?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | **[Business Systems Analyst Undergraduate Intern - 2027](https://jobright.ai/jobs/info/6ada90f154bbabbab07179ea?utm_campaign=1067&utm_source=git)** | Livermore, CA, United States | Hybrid | Dec 11 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[IT Business Systems Intern - Summer 2027](https://jobright.ai/jobs/info/6ae365a0c3139b475b5acad6?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Business Analytics Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966249662caa721b2525?utm_campaign=1067&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
@@ -120,5 +121,4 @@ For a complete list, click the following sortable link below:
 | **[Marvell Technology](https://www.marvell.com)** | **[Business Analyst Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6b1ae47f62673928271baa60?utm_campaign=1067&utm_source=git)** | Burlington, VT, United States | On Site | Dec 08 |
 | **[ACCA Careers](https://jobs.accaglobal.com/)** | **[Business Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b1cc2dd49b4975ff6bdff01?utm_campaign=1067&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
 | **[The Davey Tree Expert Company](http://www.davey.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b1a1b73857c8513ea4d369c?utm_campaign=1067&utm_source=git)** | Richfield, OH, United States | On Site | Dec 08 |
-| **[WebstaurantStore](http://www.webstaurantstore.com/)** | **[2027 Technical Business Analyst Summer Internship](https://jobright.ai/jobs/info/6b18a1f9125a56f8b6ca50e6?utm_campaign=1067&utm_source=git)** | Alaska, United States | Remote | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
