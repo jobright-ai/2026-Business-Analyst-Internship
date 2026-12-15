@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Opal Nest](https://www.linkedin.com/company/98648381)** | **[Business Analyst Internship](https://jobright.ai/jobs/info/6b20ba64cc9b43b09beb6809?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2088265db7d5b78193cdb1?utm_campaign=1067&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 | **[Scotiabank](https://www.scotiabank.com)** | **[Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027](https://jobright.ai/jobs/info/6b205b1aa3e8a71b2c7dfff7?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Linde](https://www.linde.com/)** | **[2027 Business / Finance Internship](https://jobright.ai/jobs/info/6adfcfa99e3e874dbfbb06fb?utm_campaign=1067&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 14 |
@@ -88,7 +89,7 @@ For a complete list, click the following sortable link below:
 | **[CVS Health](https://www.cvshealth.com/)** | **[Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b1c5a274818b9566e319a35?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 11 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Operations & Data Analytics Intern](https://jobright.ai/jobs/info/6aff90851126e09fee09163e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
 | **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Intern Job Details / Hatch](https://jobright.ai/jobs/info/6aecb8073967d67f6359efed?utm_campaign=1067&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6aa9b6adeff87f571fc9ae43?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6abc217fb23c6fb2b81a54f0?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | **[Business Systems Analyst Undergraduate Intern - 2027](https://jobright.ai/jobs/info/6ada90f154bbabbab07179ea?utm_campaign=1067&utm_source=git)** | Livermore, CA, United States | Hybrid | Dec 11 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[IT Business Systems Intern - Summer 2027](https://jobright.ai/jobs/info/6ae365a0c3139b475b5acad6?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Business Analytics Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966249662caa721b2525?utm_campaign=1067&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
@@ -122,7 +123,7 @@ For a complete list, click the following sortable link below:
 | **[Coveo](http://www.coveo.com)** | **[Business Analysis Intern, Winter 2027](https://jobright.ai/jobs/info/6b05ed5771c8f4e3660e9ebd?utm_campaign=1067&utm_source=git)** | Montréal, Quebec, Canada | Hybrid | Dec 08 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Business Research Assistant Intern](https://jobright.ai/jobs/info/6b187f506e492f1d10aaa0ec?utm_campaign=1067&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
 | **[Scoular](http://www.scoular.com/)** | **[IT Intern - Summer 2027](https://jobright.ai/jobs/info/6abbe37d7119e56191ce9a92?utm_campaign=1067&utm_source=git)** | Omaha, NE, United States | On Site | Dec 08 |
-| **[CHS Inc.](https://www.chsinc.com)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b175284846376c5e53cac0d?utm_campaign=1067&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 08 |
-| ↳ | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b1751bd37079c74d5586501?utm_campaign=1067&utm_source=git)** | Inver Grove Heights, MN, United States | Hybrid | Dec 08 |
+| **[CHS Inc.](https://www.chsinc.com)** | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b1751bd37079c74d5586501?utm_campaign=1067&utm_source=git)** | Inver Grove Heights, MN, United States | Hybrid | Dec 08 |
+| ↳ | **[Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b175284846376c5e53cac0d?utm_campaign=1067&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 08 |
 | **[Madison International Realty](http://madisonint.com)** | **[Spring 2027 Business Analytics Intern (Part-Time)](https://jobright.ai/jobs/info/6b1833fc9ba6f7c1231d26ea?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
