@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SAIC](http://www.saic.com)** | **[Business Management Intern](https://jobright.ai/jobs/info/6b21c791232bf49fe2e75958?utm_campaign=1067&utm_source=git)** | Maryland, United States | Remote | Dec 15 |
+| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 15 |
+| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 15 |
 | **[Hanford Tank Waste Operations & Closure (H2C)](https://hanfordtanks.com)** | **[Undergrad Intern Business](https://jobright.ai/jobs/info/6b219bf33e9ec7da8310c5b8?utm_campaign=1067&utm_source=git)** | Richland, WA, United States | On Site | Dec 15 |
 | **[CoServ](https://www.coserv.com/)** | **[Business Systems Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b21937ef16ddea9fb4c087e?utm_campaign=1067&utm_source=git)** | Corinth, TX, United States | On Site | Dec 15 |
 | **[Bestow](https://www.bestow.com)** | **[Business Operations and AI Intern](https://jobright.ai/jobs/info/6b21763e3e9ec7da8310a9d1?utm_campaign=1067&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
@@ -125,5 +128,5 @@ For a complete list, click the following sortable link below:
 | **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1ad3ccb24cbc6d6832a56a?utm_campaign=1067&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 09 |
 | **[Carnival Corporation](http://carnivalcorp.com)** | **[Intern, Corporate IT Sourcing](https://jobright.ai/jobs/info/6afb75b0b2e06df25797485f?utm_campaign=1067&utm_source=git)** | Miami, FL, United States | On Site | Dec 09 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6afc9e16e0cdcfc91142de40?utm_campaign=1067&utm_source=git)** | Rancho Bernardo, CA, United States | On Site | Dec 09 |
-| **[Vulcan Materials Company](https://www.vulcanmaterials.com/)** | **[2027 Summer Internship- Enterprise Business Solutions](https://jobright.ai/jobs/info/6ac3af53372c01f6cd731829?utm_campaign=1067&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 09 |
+| **[Vulcan Materials Company](https://www.vulcanmaterials.com/)** | **[2027 Summer Internship- Enterprise Business Solutions](https://jobright.ai/jobs/info/6ac3af4a064da25272e0ec02?utm_campaign=1067&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
