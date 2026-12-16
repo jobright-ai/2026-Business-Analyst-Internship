@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b224b978d6292601a784cad?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 16 |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | **[Business Systems Analyst Undergraduate Intern - 2027](https://jobright.ai/jobs/info/6ada90f154bbabbab07179ea?utm_campaign=1067&utm_source=git)** | Livermore, CA, United States | Hybrid | Dec 15 |
 | **[HEICO](http://www.heico.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21e77c232bf49fe2e768ed?utm_campaign=1067&utm_source=git)** | Princeton, FL, United States | On Site | Dec 15 |
 | **[ASML](https://www.asml.com)** | **[Internship- Business Process](https://jobright.ai/jobs/info/6b185fbecba916cb1a636c58?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 15 |
@@ -71,8 +72,8 @@ For a complete list, click the following sortable link below:
 | **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Business Systems Intern](https://jobright.ai/jobs/info/6b04ad3058147eafa299514f?utm_campaign=1067&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Services Focus](https://jobright.ai/jobs/info/6ae78ecefb2cd420ace63371?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 15 |
 | **[Siemens Energy](https://www.siemens-energy.com)** | **[Business Excellence Intern - Summer 2027](https://jobright.ai/jobs/info/6b21ea7e1622c669628ff778?utm_campaign=1067&utm_source=git)** | Orlando, FL, United States | On Site | Dec 14 |
-| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
-| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
+| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
+| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple Locations](https://jobright.ai/jobs/info/6b20e20822255db1d5b2d0a0?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[YETI](https://www.yeti.com)** | **[Technology Business Analyst Intern](https://jobright.ai/jobs/info/6b21dcef3e9ec7da8310ee06?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[TransUnion](http://www.transunion.com)** | **[Business Operations Internship - Summer 2027](https://jobright.ai/jobs/info/6b21bb13232bf49fe2e75036?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 14 |
@@ -131,6 +132,4 @@ For a complete list, click the following sortable link below:
 | **[Nasdaq](https://www.nasdaq.com)** | **[Business Analyst Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b19ffe85365b0e8b5b441f7?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 09 |
 | **[Keurig Dr Pepper Inc.](https://www.keurigdrpepper.com)** | **[Summer 2027 Intern - Business Transformation Analyst](https://jobright.ai/jobs/info/6b00888f3a9a0230ab0281ee?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | Hybrid | Dec 09 |
 | **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1ad3ccb24cbc6d6832a56a?utm_campaign=1067&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 09 |
-| **[Carnival Corporation](http://carnivalcorp.com)** | **[Intern, Corporate IT Sourcing](https://jobright.ai/jobs/info/6afb75b0b2e06df25797485f?utm_campaign=1067&utm_source=git)** | Miami, FL, United States | On Site | Dec 09 |
-| **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6afc9e16e0cdcfc91142de40?utm_campaign=1067&utm_source=git)** | Rancho Bernardo, CA, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
