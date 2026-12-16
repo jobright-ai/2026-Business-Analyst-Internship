@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[McKinsey & Company](http://www.mckinsey.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b224b978d6292601a784cad?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 16 |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | **[Business Systems Analyst Undergraduate Intern - 2027](https://jobright.ai/jobs/info/6ada90f154bbabbab07179ea?utm_campaign=1067&utm_source=git)** | Livermore, CA, United States | Hybrid | Dec 15 |
 | **[HEICO](http://www.heico.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21e77c232bf49fe2e768ed?utm_campaign=1067&utm_source=git)** | Princeton, FL, United States | On Site | Dec 15 |
 | **[ASML](https://www.asml.com)** | **[Internship- Business Process](https://jobright.ai/jobs/info/6b185fbecba916cb1a636c58?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 15 |
@@ -109,7 +108,7 @@ For a complete list, click the following sortable link below:
 | **[CVS Health](https://www.cvshealth.com/)** | **[Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b1c5a274818b9566e319a35?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 11 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Operations & Data Analytics Intern](https://jobright.ai/jobs/info/6aff90851126e09fee09163e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
 | **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Intern Job Details / Hatch](https://jobright.ai/jobs/info/6aecb8073967d67f6359efed?utm_campaign=1067&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6aa9b6adeff87f571fc9ae43?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6abc217fb23c6fb2b81a54f0?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[IT Business Systems Intern - Summer 2027](https://jobright.ai/jobs/info/6ae365a0c3139b475b5acad6?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Business Analytics Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966249662caa721b2525?utm_campaign=1067&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Business Transformation Intern](https://jobright.ai/jobs/info/6b1b08a45eb9f35750a991a3?utm_campaign=1067&utm_source=git)** | Neenah, WI, United States | On Site | Dec 10 |
@@ -130,6 +129,4 @@ For a complete list, click the following sortable link below:
 | **[Dairyland Power Cooperative](https://dairylandpower.com)** | **[Intern, Business Analyst (On-Site, La Crosse, WI)](https://jobright.ai/jobs/info/6b13037164a918e3999f76d5?utm_campaign=1067&utm_source=git)** | La Crosse, WI, United States | On Site | Dec 09 |
 | **[Amazon](https://amazon.com)** | **[Business Analyst Intern – Summer 2027](https://jobright.ai/jobs/info/6ac966606355f8776ff18e40?utm_campaign=1067&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 09 |
 | **[Nasdaq](https://www.nasdaq.com)** | **[Business Analyst Intern - 2027 Summer Internship](https://jobright.ai/jobs/info/6b19ffe85365b0e8b5b441f7?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 09 |
-| **[Keurig Dr Pepper Inc.](https://www.keurigdrpepper.com)** | **[Summer 2027 Intern - Business Transformation Analyst](https://jobright.ai/jobs/info/6b00888f3a9a0230ab0281ee?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | Hybrid | Dec 09 |
-| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1ad3ccb24cbc6d6832a56a?utm_campaign=1067&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
