@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Lewoint](https://www.linkedin.com/company/90866709)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b229d11714c4b0694cec812?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 16 |
+| **[Tokio Marine HCC](http://www.tmhcc.com/)** | **[Associate Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b062165460ce5352ae3e881?utm_campaign=1067&utm_source=git)** | Wakefield, MA, United States | On Site | Dec 16 |
 | **[SAIC](http://www.saic.com)** | **[Business Management Intern](https://jobright.ai/jobs/info/6b21c791232bf49fe2e75958?utm_campaign=1067&utm_source=git)** | Maryland, United States | Remote | Dec 16 |
 | **[TransUnion](http://www.transunion.com)** | **[Business Operations Internship - Summer 2027](https://jobright.ai/jobs/info/6b21bb13232bf49fe2e75036?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 16 |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | **[Business Systems Analyst Undergraduate Intern - 2027](https://jobright.ai/jobs/info/6ada90f154bbabbab07179ea?utm_campaign=1067&utm_source=git)** | Livermore, CA, United States | Hybrid | Dec 15 |
@@ -73,8 +74,8 @@ For a complete list, click the following sortable link below:
 | **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Business Systems Intern](https://jobright.ai/jobs/info/6b04ad3058147eafa299514f?utm_campaign=1067&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Services Focus](https://jobright.ai/jobs/info/6ae78ecefb2cd420ace63371?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 15 |
 | **[Siemens Energy](https://www.siemens-energy.com)** | **[Business Excellence Intern - Summer 2027](https://jobright.ai/jobs/info/6b21ea7e1622c669628ff778?utm_campaign=1067&utm_source=git)** | Orlando, FL, United States | On Site | Dec 14 |
-| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
-| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
+| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
+| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple Locations](https://jobright.ai/jobs/info/6b20e20822255db1d5b2d0a0?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[YETI](https://www.yeti.com)** | **[Technology Business Analyst Intern](https://jobright.ai/jobs/info/6b21dcef3e9ec7da8310ee06?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Business Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b2176737f1a1669054cfa4a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -125,6 +126,4 @@ For a complete list, click the following sortable link below:
 | **[Alpek Polyester USA](https://alpekpolyesterusacareers.com/)** | **[Summer 2027 Intern - Commercial](https://jobright.ai/jobs/info/6b1b9ead62673928271bebcb?utm_campaign=1067&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 10 |
 | **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Intern Job Details / Hatch](https://jobright.ai/jobs/info/6b1c9c6dbe37db81c2bc8d42?utm_campaign=1067&utm_source=git)** | Denver, CO, United States | On Site | Dec 10 |
 | **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6b1a219b63a63eb5748ec80a?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 09 |
-| **[Voya Financial](https://www.voya.com/)** | **[Business Process Technology Intern](https://jobright.ai/jobs/info/6b1a0be775b6738bbb62cf9e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
-| **[McDonald's](http://www.mcdonalds.com)** | **[Business Technical Analyst Intern Job Details / McDonald's Corporation](https://jobright.ai/jobs/info/6b1a2fcb63a63eb5748ece30?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
