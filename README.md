@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[RBC](https://www.rbc.com)** | **[2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://jobright.ai/jobs/info/6b242d1f155d4348d2e2ccd3?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 17 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business & Technology Efficiency Intern](https://jobright.ai/jobs/info/6aee3b37c7498922fe0ca84a?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 17 |
 | **[ANDRITZ](http://www.andritz.com)** | **[Internship - IT Coordinator / Business Analyst](https://jobright.ai/jobs/info/6b243cc34f423626a864d7b2?utm_campaign=1067&utm_source=git)** | Pointe-Claire, QC, Canada | On Site | Dec 17 |
 | **[Koch](https://www.kochinc.com)** | **[Summer 2027 Business Analytics & Insights Intern](https://jobright.ai/jobs/info/6ab6fc103a2ec87116e24eb4?utm_campaign=1067&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 17 |
@@ -64,7 +65,6 @@ For a complete list, click the following sortable link below:
 | **[Celestica](https://www.celestica.com)** | **[Student Intern,  Corporate Sustainability](https://jobright.ai/jobs/info/6b2101515db7d5b78193e0a9?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 17 |
 | **[Nucor Corporation](http://www.nucor.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6b07157508b131a5c657797b?utm_campaign=1067&utm_source=git)** | Rock Hill, SC, United States | On Site | Dec 17 |
 | **[Ultimus Fund Solutions](http://www.ultimusfundsolutions.com/)** | **[Intern, Business Analyst, Shareholder Services Technology](https://jobright.ai/jobs/info/6b2404d779cb96bfd8bef69d?utm_campaign=1067&utm_source=git)** | Omaha, NE, United States | On Site | Dec 16 |
-| **[RBC](https://www.rbc.com)** | **[2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://jobright.ai/jobs/info/6b242d1f155d4348d2e2ccd3?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 16 |
 | **[Novo Nordisk](https://www.novonordisk.com)** | **[Internship - IT Coordinator / Business Analyst Job Details / ANDRITZ AG](https://jobright.ai/jobs/info/6b244a3e4f423626a864e0d3?utm_campaign=1067&utm_source=git)** | Pointe-Claire, Quebec, Canada | On Site | Dec 16 |
 | **[Great American Insurance Group](http://www.greatamericaninsurancegroup.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b244c93e1324869ae9fee01?utm_campaign=1067&utm_source=git)** | Cincinnati, OH, United States | Hybrid | Dec 16 |
 | **[ANDRITZ](http://www.andritz.com)** | **[Internship - IT Coordinator / Business Analyst](https://jobright.ai/jobs/info/6b244bf7426e365208325af3?utm_campaign=1067&utm_source=git)** | Pointe-Claire, Quebec, Canada | On Site | Dec 16 |
@@ -88,8 +88,8 @@ For a complete list, click the following sortable link below:
 | **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Business Systems Intern](https://jobright.ai/jobs/info/6b04ad3058147eafa299514f?utm_campaign=1067&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Services Focus](https://jobright.ai/jobs/info/6ae78ecefb2cd420ace63371?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 15 |
 | **[Siemens Energy](https://www.siemens-energy.com)** | **[Business Excellence Intern - Summer 2027](https://jobright.ai/jobs/info/6b21ea7e1622c669628ff778?utm_campaign=1067&utm_source=git)** | Orlando, FL, United States | On Site | Dec 14 |
-| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
-| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
+| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
+| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple Locations](https://jobright.ai/jobs/info/6b20e20822255db1d5b2d0a0?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[YETI](https://www.yeti.com)** | **[Technology Business Analyst Intern](https://jobright.ai/jobs/info/6b21dcef3e9ec7da8310ee06?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Business Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b2176737f1a1669054cfa4a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -125,6 +125,4 @@ For a complete list, click the following sortable link below:
 | **[Hatch](https://www.hatch.com)** | **[Transit Business Analyst Intern Job Details / Hatch](https://jobright.ai/jobs/info/6aecb8073967d67f6359efed?utm_campaign=1067&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
 | **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6aa9b6adeff87f571fc9ae43?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[IT Business Systems Intern - Summer 2027](https://jobright.ai/jobs/info/6ae365a0c3139b475b5acad6?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 11 |
-| **[Indianapolis Colts](http://www.colts.com)** | **[Business Analytics Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966249662caa721b2525?utm_campaign=1067&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
-| **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Business Transformation Intern](https://jobright.ai/jobs/info/6b1b08a45eb9f35750a991a3?utm_campaign=1067&utm_source=git)** | Neenah, WI, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
