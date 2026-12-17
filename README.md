@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Brilyon Ventures](brilyonventures.com)** | **[Business Analyst Internship](https://jobright.ai/jobs/info/6b235ff84f423626a8649086?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 16 |
 | **[Nevada National Security Sites](https://nnss.gov)** | **[Undergraduate Business Internship (Associate in Business - Levels I - IV)](https://jobright.ai/jobs/info/6b2329a993b485be54345025?utm_campaign=1067&utm_source=git)** | North Las Vegas, NV, United States | On Site | Dec 16 |
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Business Operations Intern - Connected Warfare](https://jobright.ai/jobs/info/6ad930db39284cd52428532a?utm_campaign=1067&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 16 |
 | **[Koch](https://www.kochinc.com)** | **[Summer 2027 Business Analytics & Insights Intern](https://jobright.ai/jobs/info/6ab6fc103a2ec87116e24eb4?utm_campaign=1067&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 16 |
