@@ -123,5 +123,4 @@ For a complete list, click the following sortable link below:
 | **[CVS Health](https://www.cvshealth.com/)** | **[Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://jobright.ai/jobs/info/6b1c5a274818b9566e319a35?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 11 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Operations & Data Analytics Intern](https://jobright.ai/jobs/info/6aff90851126e09fee09163e?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
 | **[Mercury Systems](http://www.mrcy.com)** | **[2027 IT Business Systems Intern](https://jobright.ai/jobs/info/6aa9b6adeff87f571fc9ae43?utm_campaign=1067&utm_source=git)** | Andover, MA, United States | On Site | Dec 11 |
-| **[Medline](http://www.medline.com/home.jsp)** | **[IT Business Systems Intern - Summer 2027](https://jobright.ai/jobs/info/6ae365a0c3139b475b5acad6?utm_campaign=1067&utm_source=git)** | Northbrook, IL, United States | Hybrid | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
