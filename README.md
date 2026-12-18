@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Quad](https://www.quad.com)** | **[Business Analyst Intern, Supply Chain](https://jobright.ai/jobs/info/6b259f2714df4cb6e63c5fe8?utm_campaign=1067&utm_source=git)** | Sussex, WI, United States | On Site | Dec 18 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Services Intern](https://jobright.ai/jobs/info/6aed0daca2661405dc2c8d36?utm_campaign=1067&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Dec 18 |
 | **[RBC](https://www.rbc.com)** | **[2027 Capital Markets, COO Group, Summer Business Analyst (12 months)](https://jobright.ai/jobs/info/6b242d1f155d4348d2e2ccd3?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 17 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business & Technology Efficiency Intern](https://jobright.ai/jobs/info/6aee3b37c7498922fe0ca84a?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 17 |
@@ -118,6 +119,4 @@ For a complete list, click the following sortable link below:
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Business Improvement Internship (Summer 2027)](https://jobright.ai/jobs/info/6b00a61ad1fe3bc162e3d8da?utm_campaign=1067&utm_source=git)** | Dublin, OH, United States | Hybrid | Dec 12 |
 | **[Ruan Transportation Management Systems](https://www.ruan.com/)** | **[Integrated Solutions Intern - Summer 2027](https://jobright.ai/jobs/info/6aa9c69b10b1cd4f41607ce7?utm_campaign=1067&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 12 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Federal Reserve Summer Business 2027 Internship](https://jobright.ai/jobs/info/6a8f7606d96ad228f125dd36?utm_campaign=1067&utm_source=git)** | Richmond, VA, United States | On Site | Dec 12 |
-| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
