@@ -57,8 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Business Strategy & Analytics Intern](https://jobright.ai/jobs/info/6b25dfbeb389ac6326ac429f?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
+| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Business and Data Analyst (Full time, Paid Intern) - Special Projects Department](https://jobright.ai/jobs/info/6b25da20095adb91852885e3?utm_campaign=1067&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern Crude Business Dev](https://jobright.ai/jobs/info/6b25c5be6b78cb6383707f1b?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
-| **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b25c5768adab3bec560c1b9?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 18 |
 | **[Quad](https://www.quad.com)** | **[Business Analyst Intern, Supply Chain](https://jobright.ai/jobs/info/6b259f2714df4cb6e63c5fe8?utm_campaign=1067&utm_source=git)** | Sussex, WI, United States | On Site | Dec 18 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Services Intern](https://jobright.ai/jobs/info/6aed0daca2661405dc2c8d36?utm_campaign=1067&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Dec 18 |
@@ -121,5 +122,4 @@ For a complete list, click the following sortable link below:
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Future IT Leaders - Summer 2027 Intern (US Person Required)](https://jobright.ai/jobs/info/6a8f9bd98ffa38557e6c9d3f?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 12 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Business Improvement Internship (Summer 2027)](https://jobright.ai/jobs/info/6b00a61ad1fe3bc162e3d8da?utm_campaign=1067&utm_source=git)** | Dublin, OH, United States | Hybrid | Dec 12 |
 | **[Ruan Transportation Management Systems](https://www.ruan.com/)** | **[Integrated Solutions Intern - Summer 2027](https://jobright.ai/jobs/info/6aa9c69b10b1cd4f41607ce7?utm_campaign=1067&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 12 |
-| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Federal Reserve Summer Business 2027 Internship](https://jobright.ai/jobs/info/6a8f7606d96ad228f125dd36?utm_campaign=1067&utm_source=git)** | Richmond, VA, United States | On Site | Dec 12 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
