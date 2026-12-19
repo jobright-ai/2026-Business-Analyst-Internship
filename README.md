@@ -57,8 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Business Strategy & Analytics Intern](https://jobright.ai/jobs/info/6b25dfbeb389ac6326ac429f?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Business and Data Analyst (Full time, Paid Intern) - Special Projects Department](https://jobright.ai/jobs/info/6b25da20095adb91852885e3?utm_campaign=1067&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
+| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
+| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 18 |
+| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b2608fb14df4cb6e63c84ab?utm_campaign=1067&utm_source=git)** | Henderson, NV, United States | On Site | Dec 18 |
+| **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Business Strategy & Analytics Intern](https://jobright.ai/jobs/info/6b25dfbeb389ac6326ac429f?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Intern Business Analyst – Application Services – 2027](https://jobright.ai/jobs/info/6b25e900b389ac6326ac43f4?utm_campaign=1067&utm_source=git)** | Bedford, Quebec, Canada | On Site | Dec 18 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern Crude Business Dev](https://jobright.ai/jobs/info/6b25c5be6b78cb6383707f1b?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 18 |
@@ -80,7 +83,6 @@ For a complete list, click the following sortable link below:
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Business Research Assistant Intern](https://jobright.ai/jobs/info/6b187f506e492f1d10aaa0ec?utm_campaign=1067&utm_source=git)** | Louisville, KY, United States | On Site | Dec 16 |
 | **[Koch](https://www.kochinc.com)** | **[Summer 2027 Business Analytics & Insights Intern](https://jobright.ai/jobs/info/6ab1b7e9f9692ca98b04b8fc?utm_campaign=1067&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 16 |
 | **[CN](http://www.cn.ca)** | **[Intern-Business Analyst - Commercial and Supply Chain - Indigenous](https://jobright.ai/jobs/info/6b22ca5593b485be54340e42?utm_campaign=1067&utm_source=git)** | Greater Montreal Metropolitan Area, Canada | Hybrid | Dec 16 |
-| **[SAIC](http://www.saic.com)** | **[Business Management Intern](https://jobright.ai/jobs/info/6b21c791232bf49fe2e75958?utm_campaign=1067&utm_source=git)** | Maryland, United States | Remote | Dec 16 |
 | **[Vanderbilt Mortgage and Finance, Inc](https://www.vmf.com)** | **[Business Analytics Internship](https://jobright.ai/jobs/info/6b131e871d0a5ca530b40d77?utm_campaign=1067&utm_source=git)** | Maryville, TN, United States | On Site | Dec 16 |
 | **[Tokio Marine HCC](http://www.tmhcc.com/)** | **[Associate Business Systems Analyst Intern](https://jobright.ai/jobs/info/6b062165460ce5352ae3e881?utm_campaign=1067&utm_source=git)** | Wakefield, MA, United States | On Site | Dec 16 |
 | **[TransUnion](http://www.transunion.com)** | **[Business Operations Internship - Summer 2027](https://jobright.ai/jobs/info/6b21bb13232bf49fe2e75036?utm_campaign=1067&utm_source=git)** | Chicago, IL, United States | On Site | Dec 16 |
