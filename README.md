@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Energy Transfer](http://www.energytransfer.com)** | **[Intern Crude Business Dev](https://jobright.ai/jobs/info/6b25c5be6b78cb6383707f1b?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
+| **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b25c5768adab3bec560c1b9?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Business Process Analyst Intern](https://jobright.ai/jobs/info/6b132ffb593d8542eff55252?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 18 |
 | **[Quad](https://www.quad.com)** | **[Business Analyst Intern, Supply Chain](https://jobright.ai/jobs/info/6b259f2714df4cb6e63c5fe8?utm_campaign=1067&utm_source=git)** | Sussex, WI, United States | On Site | Dec 18 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Services Intern](https://jobright.ai/jobs/info/6aed0daca2661405dc2c8d36?utm_campaign=1067&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Dec 18 |
