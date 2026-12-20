@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[DrewFeig](https://www.linkedin.com/company/108576909)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b283ff48c05d77f4126d7fd?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business & Technology Efficiency Intern](https://jobright.ai/jobs/info/6b2447d0426e365208325643?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 20 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e51b095adb918528c98b?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
 | ↳ | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
@@ -67,8 +66,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern-Stage Business Analyst - SAP Foundation - Analyste d'affaires - Fondations SAP](https://jobright.ai/jobs/info/6b1cc5d28765b02ed79b87ce?utm_campaign=1067&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
 | **[Quad](https://www.quad.com)** | **[Business Analyst Intern, Supply Chain](https://jobright.ai/jobs/info/6b259f2714df4cb6e63c5fe8?utm_campaign=1067&utm_source=git)** | Sussex, WI, United States | On Site | Dec 19 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Business and Data Analyst (Full time, Paid Intern) - Special Projects Department](https://jobright.ai/jobs/info/6b25da20095adb91852885e3?utm_campaign=1067&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
-| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 18 |
+| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 18 |
+| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b2608fb14df4cb6e63c84ab?utm_campaign=1067&utm_source=git)** | Henderson, NV, United States | On Site | Dec 18 |
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Business Strategy & Analytics Intern](https://jobright.ai/jobs/info/6b25dfbeb389ac6326ac429f?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern Crude Business Dev](https://jobright.ai/jobs/info/6b25c5be6b78cb6383707f1b?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
