@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Focus Loom](https://www.linkedin.com/company/106102351)** | **[Business Analyst Internship](https://jobright.ai/jobs/info/6b2828fa6b78cb638370d626?utm_campaign=1067&utm_source=git)** | Dallas, TX, United States | On Site | Dec 20 |
+| **[DrewFeig](https://www.linkedin.com/company/108576909)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b283ff48c05d77f4126d7fd?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business & Technology Efficiency Intern](https://jobright.ai/jobs/info/6b2447d0426e365208325643?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 20 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e51b095adb918528c98b?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
 | ↳ | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
@@ -103,8 +103,8 @@ For a complete list, click the following sortable link below:
 | **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Business Systems Intern](https://jobright.ai/jobs/info/6b04ad3058147eafa299514f?utm_campaign=1067&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Services Focus](https://jobright.ai/jobs/info/6ae78ecefb2cd420ace63371?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 15 |
 | **[Siemens Energy](https://www.omterra.com/)** | **[Business Excellence Intern - Summer 2027](https://jobright.ai/jobs/info/6b21ea7e1622c669628ff778?utm_campaign=1067&utm_source=git)** | Orlando, FL, United States | On Site | Dec 14 |
-| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
-| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
+| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
+| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple Locations](https://jobright.ai/jobs/info/6b20e20822255db1d5b2d0a0?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[YETI](https://www.yeti.com)** | **[Technology Business Analyst Intern](https://jobright.ai/jobs/info/6b21dcef3e9ec7da8310ee06?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Business Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b2176737f1a1669054cfa4a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -120,5 +120,4 @@ For a complete list, click the following sortable link below:
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management, Summer Business Analyst (4-16 months)](https://jobright.ai/jobs/info/6b1f8f77999440b862fd95d4?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Scotiabank](https://www.scotiabank.com)** | **[Wealth Management - Data Analytics Internship/Co-op - Summer 2027](https://jobright.ai/jobs/info/6b1f786d5db7d5b781939245?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Analysis Focus](https://jobright.ai/jobs/info/6ae78ecba2a252e219423d5c?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 14 |
-| **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027– Business Analyst (Toronto)](https://jobright.ai/jobs/info/6b1f528dbe37db81c2bcbf39?utm_campaign=1067&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Hybrid | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
