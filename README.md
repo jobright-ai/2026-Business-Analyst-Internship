@@ -57,16 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
-| ↳ | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e5b18c05d77f4126c94f?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
+| **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e51b095adb918528c98b?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
+| ↳ | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Inventory Management Internship (Summer 2027)](https://jobright.ai/jobs/info/6a99d34e1388387060590ab9?utm_campaign=1067&utm_source=git)** | Dublin, OH, United States | On Site | Dec 20 |
 | **[Albertsons Companies](https://www.albertsonscompanies.com/)** | **[2027 Summer Business Internship](https://jobright.ai/jobs/info/6a8f8a6aa19886486675de04?utm_campaign=1067&utm_source=git)** | Itasca, IL, United States | On Site | Dec 20 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Business Analyst - Commercial and Supply Chain-Analyste d'affaires - Commercial et chaîne d'approvisionnement](https://jobright.ai/jobs/info/6b26b3a66b78cb638370a433?utm_campaign=1067&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
 | ↳ | **[Intern-Stage Business Analyst - SAP Foundation - Analyste d'affaires - Fondations SAP](https://jobright.ai/jobs/info/6b1cc5d28765b02ed79b87ce?utm_campaign=1067&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
 | **[Quad](https://www.quad.com)** | **[Business Analyst Intern, Supply Chain](https://jobright.ai/jobs/info/6b259f2714df4cb6e63c5fe8?utm_campaign=1067&utm_source=git)** | Sussex, WI, United States | On Site | Dec 19 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Business and Data Analyst (Full time, Paid Intern) - Special Projects Department](https://jobright.ai/jobs/info/6b25da20095adb91852885e3?utm_campaign=1067&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
-| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
+| **[CGI](https://www.cgi.com)** | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
+| ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git)** | New Brunswick, NJ, United States | On Site | Dec 18 |
 | ↳ | **[Business Analyst Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b2608fb14df4cb6e63c84ab?utm_campaign=1067&utm_source=git)** | Henderson, NV, United States | On Site | Dec 18 |
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Business Strategy & Analytics Intern](https://jobright.ai/jobs/info/6b25dfbeb389ac6326ac429f?utm_campaign=1067&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern Crude Business Dev](https://jobright.ai/jobs/info/6b25c5be6b78cb6383707f1b?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
@@ -119,5 +119,4 @@ For a complete list, click the following sortable link below:
 | **[Scotiabank](https://www.scotiabank.com)** | **[Wealth Management - Data Analytics Internship/Co-op - Summer 2027](https://jobright.ai/jobs/info/6b1f786d5db7d5b781939245?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Analysis Focus](https://jobright.ai/jobs/info/6ae78ecba2a252e219423d5c?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 14 |
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027– Business Analyst (Toronto)](https://jobright.ai/jobs/info/6b1f528dbe37db81c2bcbf39?utm_campaign=1067&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Hybrid | Dec 13 |
-| **[Argonne National Laboratory](http://www.anl.gov/)** | **[Business Systems Administration Internship](https://jobright.ai/jobs/info/6a60bd61a4c799127e993fd1?utm_campaign=1067&utm_source=git)** | Lemont, IL, United States | Remote | Dec 13 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
