@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Riddell](http://www.riddell.com/)** | **[Intern - Business Process](https://jobright.ai/jobs/info/6b29a5f66b78cb6383713529?utm_campaign=1067&utm_source=git)** | Irving, TX, United States | On Site | Dec 21 |
 | **[Co-operators](http://www.cooperators.ca)** | **[Business Enablement Co-op Student](https://jobright.ai/jobs/info/6b2984df6b78cb6383712432?utm_campaign=1067&utm_source=git)** | Ontario, Canada | Hybrid | Dec 21 |
 | **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 21 |
 | **[PADNOS](http://padnos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b295ed36b78cb63837110b2?utm_campaign=1067&utm_source=git)** | Livonia, MI, United States | On Site | Dec 20 |
 | **[Franke Group](https://www.franke.com/in/en/home.html)** | **[Information Technology - Business Systems Intern - Franke Management](https://jobright.ai/jobs/info/6b2990738adab3bec5616cd5?utm_campaign=1067&utm_source=git)** | Smyrna, TN, United States | On Site | Dec 20 |
+| **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[Business Co-op/Intern - Fall 2027](https://jobright.ai/jobs/info/6b2999388adab3bec561718b?utm_campaign=1067&utm_source=git)** | Lincoln, AL, United States | Hybrid | Dec 20 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business & Technology Efficiency Intern](https://jobright.ai/jobs/info/6b2447d0426e365208325643?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 20 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e51b095adb918528c98b?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
 | ↳ | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
@@ -106,7 +108,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Summer Business Performance & Analytics Intern (Houston, TX)](https://jobright.ai/jobs/info/6aa3d0a09b7684dd0b92df72?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 15 |
 | **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Business Systems Intern](https://jobright.ai/jobs/info/6b04ad3058147eafa299514f?utm_campaign=1067&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Undergraduate Intern – Business Services Focus](https://jobright.ai/jobs/info/6ae78ecefb2cd420ace63371?utm_campaign=1067&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 15 |
-| **[Siemens Energy](https://www.omterra.com/)** | **[Business Excellence Intern - Summer 2027](https://jobright.ai/jobs/info/6b21ea7e1622c669628ff778?utm_campaign=1067&utm_source=git)** | Orlando, FL, United States | On Site | Dec 14 |
-| **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
-| ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
