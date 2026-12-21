@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Brilyon Ventures](brilyonventures.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b292f48095adb918528f621?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 21 |
 | **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 21 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business & Technology Efficiency Intern](https://jobright.ai/jobs/info/6b2447d0426e365208325643?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 20 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e51b095adb918528c98b?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
@@ -110,6 +111,4 @@ For a complete list, click the following sortable link below:
 | **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Business Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b2176737f1a1669054cfa4a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2088265db7d5b78193cdb1?utm_campaign=1067&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 | **[Scotiabank](https://www.scotiabank.com)** | **[Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027](https://jobright.ai/jobs/info/6b205b1aa3e8a71b2c7dfff7?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| **[Linde](https://www.linde.com/)** | **[2027 Business / Finance Internship](https://jobright.ai/jobs/info/6adfcfa99e3e874dbfbb06fb?utm_campaign=1067&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 14 |
-| ↳ | **[2027 Business / Information Technology Internship](https://jobright.ai/jobs/info/6adfcf9d065c4e77efafbc6a?utm_campaign=1067&utm_source=git)** | Tonawanda, NY, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
