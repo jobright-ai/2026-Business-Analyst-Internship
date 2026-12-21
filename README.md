@@ -106,7 +106,4 @@ For a complete list, click the following sortable link below:
 | **[NCR Atleos](https://www.ncratleos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4513e9ec7da8310e22c?utm_campaign=1067&utm_source=git)** | Frisco, TX, United States | On Site | Dec 14 |
 | ↳ | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b21c4533e9ec7da8310e22e?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple Locations](https://jobright.ai/jobs/info/6b20e20822255db1d5b2d0a0?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
-| **[YETI](https://www.yeti.com)** | **[Technology Business Analyst Intern](https://jobright.ai/jobs/info/6b21dcef3e9ec7da8310ee06?utm_campaign=1067&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
-| **[RBC](https://www.rbc.com)** | **[Summer 2027 Student – Business Analyst, Personal Banking (4, 8, 12 Months)](https://jobright.ai/jobs/info/6b2176737f1a1669054cfa4a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2088265db7d5b78193cdb1?utm_campaign=1067&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
