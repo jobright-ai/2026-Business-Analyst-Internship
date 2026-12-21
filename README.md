@@ -112,5 +112,4 @@ For a complete list, click the following sortable link below:
 | **[Linde](https://www.linde.com/)** | **[2027 Business / Finance Internship](https://jobright.ai/jobs/info/6adfcfa99e3e874dbfbb06fb?utm_campaign=1067&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 14 |
 | ↳ | **[2027 Business / Information Technology Internship](https://jobright.ai/jobs/info/6adfcf9d065c4e77efafbc6a?utm_campaign=1067&utm_source=git)** | Tonawanda, NY, United States | On Site | Dec 14 |
 | **[Kenan Advantage Group](http://www.thekag.com/)** | **[Business Operations & Analytics Intern](https://jobright.ai/jobs/info/6b20559e5db7d5b78193bc88?utm_campaign=1067&utm_source=git)** | Hope Hull, AL 36043, United States | On Site | Dec 14 |
-| ↳ | **[Business Operations & Analytics Intern](https://jobright.ai/jobs/info/6b203d335db7d5b78193b44b?utm_campaign=1067&utm_source=git)** | Hope Hull, AL, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
