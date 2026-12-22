@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[KBX Logistics](http://www.kbx.com)** | **[Summer 2027 Business Analytics & Insights Intern](https://jobright.ai/jobs/info/6ab1f0df191d8c340dbdd47a?utm_campaign=1067&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 21 |
 | **[Louis Vuitton](http://www.louisvuitton.com)** | **[Business Performance Intern – Full Time 2027](https://jobright.ai/jobs/info/6b2a1266095adb91852959a6?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
 | **[Vallourec - North America](http://www.vallourec.com/)** | **[Purchasing Process Improvement Intern](https://jobright.ai/jobs/info/6b29b25114df4cb6e63d3a4f?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 21 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29b3498adab3bec56183d2?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 21 |
@@ -109,5 +108,4 @@ For a complete list, click the following sortable link below:
 | **[CoServ](https://www.coserv.com/)** | **[Business Systems Analyst Intern - Summer 2027](https://jobright.ai/jobs/info/6b21937ef16ddea9fb4c087e?utm_campaign=1067&utm_source=git)** | Corinth, TX, United States | On Site | Dec 15 |
 | **[Bestow](https://www.bestow.com)** | **[Business Operations and AI Intern](https://jobright.ai/jobs/info/6b21763e3e9ec7da8310a9d1?utm_campaign=1067&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
 | **[General Atomics Aeronautical Systems](https://ga-asi.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6b2185dd3313803f2057e1f8?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | On Site | Dec 15 |
-| **[Constellation](https://www.constellationenergy.com)** | **[2027 Summer Commercial Business Solutions Intern (Baltimore, MD)](https://jobright.ai/jobs/info/6ab4189dd2f5fbd604be18ba?utm_campaign=1067&utm_source=git)** | Baltimore, MD, United States | Hybrid | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
