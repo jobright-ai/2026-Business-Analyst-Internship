@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SPX Technologies](http://www.spx.com)** | **[Business Analytics Intern Job Details / our team](https://jobright.ai/jobs/info/6b05c4c20a025d0ca4ff54bc?utm_campaign=1067&utm_source=git)** | Burr Ridge, IL, United States | Hybrid | Dec 22 |
 | **[Louis Vuitton](http://www.louisvuitton.com)** | **[Business Performance Intern – Full Time 2027](https://jobright.ai/jobs/info/6b2a1266095adb91852959a6?utm_campaign=1067&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
 | **[Vallourec - North America](http://www.vallourec.com/)** | **[Purchasing Process Improvement Intern](https://jobright.ai/jobs/info/6b29b25114df4cb6e63d3a4f?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 21 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29b3498adab3bec56183d2?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 21 |
