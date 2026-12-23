@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
+| **[QTS Data Centers](http://www.qtsdatacenters.com)** | **[Summer 2027 Internship: Process Analytics - Technology Delivery Team](https://jobright.ai/jobs/info/6b0ee035b92357529f91e8b3?utm_campaign=1067&utm_source=git)** | Suwanee, GA, United States | On Site | Dec 23 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Operation Data and Analytics Intern](https://jobright.ai/jobs/info/6b105a444594df9bdec1cd7a?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[The Campbell's Company](https://www.thecampbellscompany.com/)** | **[Business Analyst (Co-op), DA&AI](https://jobright.ai/jobs/info/6a2c15cdc260bb1b8ae146ef?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 23 |
 | **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 23 |
 | **[HSB - Hartford Steam Boiler](http://www.hsb.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2bc1efb9c5ea21ace08c2d?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 23 |
-| **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 22 |
 | **[FTI](https://www.faithtechinc.com)** | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b326182ee6486b0b55fa9?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 22 |
 | ↳ | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b32790ca95bbbff880075?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 22 |
 | **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
