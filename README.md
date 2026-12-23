@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Aether Field](https://www.linkedin.com/company/108607800)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2bf0b77906d2159fe4756f?utm_campaign=1067&utm_source=git)** | Dallas, TX, United States | On Site | Dec 23 |
+| **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 23 |
+| **[RaceTrac](http://www.racetrac.com/)** | **[Operation Data and Analytics Intern](https://jobright.ai/jobs/info/6b105a444594df9bdec1cd7a?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[The Campbell's Company](https://www.thecampbellscompany.com/)** | **[Business Analyst (Co-op), DA&AI](https://jobright.ai/jobs/info/6a2c15cdc260bb1b8ae146ef?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 23 |
 | **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 23 |
 | **[HSB - Hartford Steam Boiler](http://www.hsb.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2bc1efb9c5ea21ace08c2d?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 23 |
+| **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 22 |
 | **[FTI](https://www.faithtechinc.com)** | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b326182ee6486b0b55fa9?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 22 |
 | ↳ | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b32790ca95bbbff880075?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 22 |
 | **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
@@ -80,7 +82,6 @@ For a complete list, click the following sortable link below:
 | **[Samsung Electronics](https://www.samsung.com)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29f0a414df4cb6e63d4cc7?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 20 |
 | **[PADNOS](http://padnos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b295ed36b78cb63837110b2?utm_campaign=1067&utm_source=git)** | Livonia, MI, United States | On Site | Dec 20 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e51b095adb918528c98b?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
-| ↳ | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e6098adab3bec5610d76?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Inventory Management Internship (Summer 2027)](https://jobright.ai/jobs/info/6a99d34e1388387060590ab9?utm_campaign=1067&utm_source=git)** | Dublin, OH, United States | On Site | Dec 20 |
 | **[Albertsons Companies](https://www.albertsonscompanies.com/)** | **[2027 Summer Business Internship](https://jobright.ai/jobs/info/6a8f8a6aa19886486675de04?utm_campaign=1067&utm_source=git)** | Itasca, IL, United States | On Site | Dec 20 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Business Analyst - Commercial and Supply Chain-Analyste d'affaires - Commercial et chaîne d'approvisionnement](https://jobright.ai/jobs/info/6b26b3a66b78cb638370a433?utm_campaign=1067&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
