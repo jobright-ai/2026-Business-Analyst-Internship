@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
+| **[Sealing Technologies, a Parsons Company](https://www.sealingtech.com)** | **[Business Management Intern](https://jobright.ai/jobs/info/6b2c2df97906d2159fe49795?utm_campaign=1067&utm_source=git)** | Columbia, MD, United States | Hybrid | Dec 23 |
 | **[QTS Data Centers](http://www.qtsdatacenters.com)** | **[Summer 2027 Internship: Process Analytics - Technology Delivery Team](https://jobright.ai/jobs/info/6b0ee035b92357529f91e8b3?utm_campaign=1067&utm_source=git)** | Suwanee, GA, United States | On Site | Dec 23 |
 | **[TikTok](https://www.tiktok.com)** | **[Business Analyst - Intern (GBS) - 2027 Start](https://jobright.ai/jobs/info/6b27e5b18c05d77f4126c94f?utm_campaign=1067&utm_source=git)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Business Analysis and Strategy Intern (TikTok Shop - Operations Center) - 2027 Summer](https://jobright.ai/jobs/info/6a73f27ce55c73319eb19c7c?utm_campaign=1067&utm_source=git)** | Los Angeles, United States | On Site | Dec 23 |
@@ -66,19 +66,20 @@ For a complete list, click the following sortable link below:
 | **[The Campbell's Company](https://www.thecampbellscompany.com/)** | **[Business Analyst (Co-op), DA&AI](https://jobright.ai/jobs/info/6a2c15cdc260bb1b8ae146ef?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 23 |
 | **[Greystar](http://greystar.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git)** | South Carolina, United States | Remote | Dec 23 |
 | **[HSB - Hartford Steam Boiler](http://www.hsb.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2bc1efb9c5ea21ace08c2d?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 23 |
+| **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 22 |
 | **[FTI](https://www.faithtechinc.com)** | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b326182ee6486b0b55fa9?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 22 |
 | ↳ | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b32790ca95bbbff880075?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 22 |
-| **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b093d8a3d18096f48ced58d?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
+| **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b2b11940f76006e96e0ec80?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b093d8a3d18096f48ced58d?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
 | **[Marketbridge](http://www.market-bridge.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2ae315fa9450e2fd07cbc0?utm_campaign=1067&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 22 |
 | **[EQT Corporation](https://www.eqt.com)** | **[Midstream Services Intern](https://jobright.ai/jobs/info/6ada0b9803d2da7528911475?utm_campaign=1067&utm_source=git)** | Canonsburg, PA, United States | On Site | Dec 22 |
 | **[SPX Technologies](http://www.spx.com)** | **[Business Analytics Intern Job Details / our team](https://jobright.ai/jobs/info/6b05c4c20a025d0ca4ff54bc?utm_campaign=1067&utm_source=git)** | Burr Ridge, IL, United States | Hybrid | Dec 22 |
 | **[Vallourec - North America](http://www.vallourec.com/)** | **[Purchasing Process Improvement Intern](https://jobright.ai/jobs/info/6b29b25114df4cb6e63d3a4f?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 21 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29b3498adab3bec56183d2?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 21 |
 | **[Munich Re](https://www.munichre.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2b17f00f76006e96e0ef97?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 21 |
-| **[FTI](https://www.faithtechinc.com)** | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b2b572c400b47be4a5a20?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 21 |
-| ↳ | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b2b550ca95bbbff87ff65?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 21 |
+| **[FTI](https://www.faithtechinc.com)** | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b2b550ca95bbbff87ff65?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 21 |
+| ↳ | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b2b572c400b47be4a5a20?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 21 |
 | **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[Business Co-op/Intern - Fall 2027](https://jobright.ai/jobs/info/6b2999388adab3bec561718b?utm_campaign=1067&utm_source=git)** | Lincoln, AL, United States | Hybrid | Dec 21 |
 | **[Riddell](http://www.riddell.com/)** | **[Intern - Business Process](https://jobright.ai/jobs/info/6b29a5f66b78cb6383713529?utm_campaign=1067&utm_source=git)** | Irving, TX, United States | On Site | Dec 21 |
 | **[Co-operators](http://www.cooperators.ca)** | **[Business Enablement Co-op Student](https://jobright.ai/jobs/info/6b2984df6b78cb6383712432?utm_campaign=1067&utm_source=git)** | Ontario, Canada | Hybrid | Dec 21 |
@@ -105,5 +106,4 @@ For a complete list, click the following sortable link below:
 | **[Celestica](https://www.celestica.com)** | **[Student Intern,  Corporate Sustainability](https://jobright.ai/jobs/info/6b2101515db7d5b78193e0a9?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 17 |
 | **[Nucor Corporation](http://www.nucor.com)** | **[Business Systems Intern](https://jobright.ai/jobs/info/6b07157508b131a5c657797b?utm_campaign=1067&utm_source=git)** | Rock Hill, SC, United States | On Site | Dec 17 |
 | **[Nevada National Security Sites](https://nnss.gov)** | **[Undergraduate Business Internship (Associate in Business - Levels I - IV)](https://jobright.ai/jobs/info/6b2329a993b485be54345025?utm_campaign=1067&utm_source=git)** | North Las Vegas, NV, United States | On Site | Dec 16 |
-| **[Ultimus Fund Solutions](http://www.ultimusfundsolutions.com/)** | **[Intern, Business Analyst, Shareholder Services Technology](https://jobright.ai/jobs/info/6b2404d779cb96bfd8bef69d?utm_campaign=1067&utm_source=git)** | Omaha, NE, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
