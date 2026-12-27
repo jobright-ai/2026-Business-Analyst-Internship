@@ -101,10 +101,9 @@ For a complete list, click the following sortable link below:
 | **[Vallourec - North America](http://www.vallourec.com/)** | **[Purchasing Process Improvement Intern](https://jobright.ai/jobs/info/6b29b25114df4cb6e63d3a4f?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 21 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29b3498adab3bec56183d2?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 21 |
 | **[Munich Re](https://www.munichre.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2b17f00f76006e96e0ef97?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 21 |
-| **[FTI](https://www.faithtechinc.com)** | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b2b572c400b47be4a5a20?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 21 |
-| ↳ | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b2b550ca95bbbff87ff65?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 21 |
+| **[FTI](https://www.faithtechinc.com)** | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b2b550ca95bbbff87ff65?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 21 |
+| ↳ | **[Business Analyst -Summer 2027](https://jobright.ai/jobs/info/6b2b2b572c400b47be4a5a20?utm_campaign=1067&utm_source=git)** | Menasha, WI, United States | On Site | Dec 21 |
 | **[Riddell](http://www.riddell.com/)** | **[Intern - Business Process](https://jobright.ai/jobs/info/6b29a5f66b78cb6383713529?utm_campaign=1067&utm_source=git)** | Irving, TX, United States | On Site | Dec 21 |
 | **[Co-operators](http://www.cooperators.ca)** | **[Business Enablement Co-op Student](https://jobright.ai/jobs/info/6b2984df6b78cb6383712432?utm_campaign=1067&utm_source=git)** | Ontario, Canada | Hybrid | Dec 21 |
 | **[Samsung Electronics](https://www.samsung.com)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29f0a414df4cb6e63d4cc7?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 20 |
-| **[PADNOS](http://padnos.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b295ed36b78cb63837110b2?utm_campaign=1067&utm_source=git)** | Livonia, MI, United States | On Site | Dec 20 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
