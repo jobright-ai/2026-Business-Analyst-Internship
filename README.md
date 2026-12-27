@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af8ecdd5c0a9086f3613fdf?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 27 |
 | **[Menasha Corporation](http://www.menashacorporation.com/)** | **[Business Transformation Intern](https://jobright.ai/jobs/info/6b1b08a45eb9f35750a991a3?utm_campaign=1067&utm_source=git)** | Neenah, WI, United States | On Site | Dec 27 |
 | **[Autoliv](http://autoliv.com)** | **[Business Analyst / PMO Intern](https://jobright.ai/jobs/info/6a078310a203b1052e43bafd?utm_campaign=1067&utm_source=git)** | 1320 Pacific Dr, Auburn Hills, Autoliv Americas - AAM, 48326, US | On Site | Dec 27 |
 | **[Distinct Engineering Solutions, Inc.](https://www.distinct-esi.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2fff9f253dbcd7bb0238dc?utm_campaign=1067&utm_source=git)** | Woodbridge, NJ, United States | On Site | Dec 26 |
@@ -92,11 +93,11 @@ For a complete list, click the following sortable link below:
 | **[HSB - Hartford Steam Boiler](http://www.hsb.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2bc1efb9c5ea21ace08c2d?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 23 |
 | **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 22 |
 | **[FTI](https://www.faithtechinc.com)** | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b32790ca95bbbff880075?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 22 |
-| **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b2b11940f76006e96e0ec80?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
+| **[BMO](http://www.bmo.com)** | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b2b11940f76006e96e0ec80?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b0d0a47a9b4e3977418d6ef?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
 | **[Marketbridge](http://www.market-bridge.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2ae315fa9450e2fd07cbc0?utm_campaign=1067&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 22 |
 | **[EQT Corporation](https://www.eqt.com)** | **[Midstream Services Intern](https://jobright.ai/jobs/info/6ada0b9803d2da7528911475?utm_campaign=1067&utm_source=git)** | Canonsburg, PA, United States | On Site | Dec 22 |
-| **[SPX Technologies](http://www.spx.com)** | **[Business Analytics Intern Job Details / our team](https://jobright.ai/jobs/info/6b0badc5a30f88bec139d9e9?utm_campaign=1067&utm_source=git)** | Burr Ridge, IL, United States | Hybrid | Dec 22 |
+| **[SPX Technologies](http://www.spx.com)** | **[Business Analytics Intern Job Details / our team](https://jobright.ai/jobs/info/6b05c4c20a025d0ca4ff54bc?utm_campaign=1067&utm_source=git)** | Burr Ridge, IL, United States | Hybrid | Dec 22 |
 | **[Vallourec - North America](http://www.vallourec.com/)** | **[Purchasing Process Improvement Intern](https://jobright.ai/jobs/info/6b29b25114df4cb6e63d3a4f?utm_campaign=1067&utm_source=git)** | Houston, TX, United States | On Site | Dec 21 |
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Business Innovation Intern](https://jobright.ai/jobs/info/6b29b3498adab3bec56183d2?utm_campaign=1067&utm_source=git)** | Plano, TX, United States | On Site | Dec 21 |
 | **[Munich Re](https://www.munichre.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2b17f00f76006e96e0ef97?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 21 |
