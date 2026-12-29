@@ -58,7 +58,6 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Costa Farms](http://www.costafarms.com)** | **[2027 Summer Internship - Analysts](https://jobright.ai/jobs/info/6aa399925c11cce360365105?utm_campaign=1067&utm_source=git)** | Miami, FL, United States | On Site | Dec 29 |
-| ↳ | **[2027 Summer Internship - Analyst](https://jobright.ai/jobs/info/6aa3bb8d4238ea18d430dcc2?utm_campaign=1067&utm_source=git)** | Miami, FL 33170, United States | On Site | Dec 29 |
 | **[Proofpoint](http://www.proofpoint.com)** | **[Professional Services Operations Business Analyst Intern](https://jobright.ai/jobs/info/6b175478d3076a5cf9a9bd48?utm_campaign=1067&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 29 |
 | **[Kenan Advantage Group](http://www.thekag.com/)** | **[Business Operations & Analytics Intern](https://jobright.ai/jobs/info/6b20559e5db7d5b78193bc88?utm_campaign=1067&utm_source=git)** | Hope Hull, AL 36043, United States | On Site | Dec 28 |
 | **[OMERS](http://www.omers.com)** | **[Student, Platforms, Investment Finance and Operations (Summer 2027, 4 Months)](https://jobright.ai/jobs/info/6b33034b2b2cc6cccfe7f408?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
@@ -66,22 +65,22 @@ For a complete list, click the following sortable link below:
 | **[GoTo Foods](https://www.gotofoods.com)** | **[Intern, Business Performance](https://jobright.ai/jobs/info/6b3314192b2cc6cccfe7f871?utm_campaign=1067&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 28 |
 | **[Kenan Advantage Group](http://www.thekag.com/)** | **[Business Operations & Analytics Intern](https://jobright.ai/jobs/info/6b203d335db7d5b78193b44b?utm_campaign=1067&utm_source=git)** | Hope Hull, AL, United States | On Site | Dec 28 |
 | **[Maximus](http://www.maximus.com/)** | **[2027 Summer Internship-Business Analyst Intern](https://jobright.ai/jobs/info/6b329307241a73c892d4be40?utm_campaign=1067&utm_source=git)** | United States | Remote | Dec 28 |
-| **[BMO](http://www.bmo.com)** | **[Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b3219aba1c613142a3b605a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://jobright.ai/jobs/info/6b3219934eb7c84abddac828?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205a44eb7c84abddac738?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| **[BMO](http://www.bmo.com)** | **[Process Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b321992241a73c892d47385?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://jobright.ai/jobs/info/6b3205a3241a73c892d472c7?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 | ↳ | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b31e84c4eb7c84abddac3d2?utm_campaign=1067&utm_source=git)** | Jersey City, NJ, United States | On Site | Dec 27 |
 | ↳ | **[Analyst, Summer 2027 (Internship) - 10 Weeks](https://jobright.ai/jobs/info/6b31e840a1c613142a3b5bfb?utm_campaign=1067&utm_source=git)** | Naperville, IL, United States | On Site | Dec 27 |
+| ↳ | **[Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205ae241a73c892d472cf?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205a3a1c613142a3b5f73?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://jobright.ai/jobs/info/6b321994241a73c892d47387?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3219922b2cc6cccfe7833c?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b32199b2b2cc6cccfe78343?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 | ↳ | **[Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b3205b6a1c613142a3b5f80?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://jobright.ai/jobs/info/6b3205a3241a73c892d472c7?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3219922b2cc6cccfe7833c?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b321994241a73c892d47386?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://jobright.ai/jobs/info/6b321994241a73c892d47387?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205f52b2cc6cccfe78265?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b32198f241a73c892d47383?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Process Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b3205f0a1c613142a3b5f83?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
-| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205a3a1c613142a3b5f73?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b321995253dbcd7bb025953?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://jobright.ai/jobs/info/6b3219934eb7c84abddac828?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b3219aba1c613142a3b605a?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205a4a1c613142a3b5f75?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b32198f241a73c892d47383?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
+| ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b3205f52b2cc6cccfe78265?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 | ↳ | **[Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://jobright.ai/jobs/info/6b3205a3a1c613142a3b5f74?utm_campaign=1067&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 27 |
 | **[AriensCo](https://www.ariensco.com/)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b32cd82253dbcd7bb02ba60?utm_campaign=1067&utm_source=git)** | United States | On Site | Dec 27 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (business)](https://jobright.ai/jobs/info/6af8ecdd5c0a9086f3613fdf?utm_campaign=1067&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 27 |
@@ -121,5 +120,4 @@ For a complete list, click the following sortable link below:
 | **[HSB - Hartford Steam Boiler](http://www.hsb.com)** | **[Business Enablement Intern](https://jobright.ai/jobs/info/6b2bc1efb9c5ea21ace08c2d?utm_campaign=1067&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 23 |
 | **[Veradigm®](https://veradigm.com)** | **[Business Process Intern](https://jobright.ai/jobs/info/6b2c06dca09435ffa576f971?utm_campaign=1067&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 22 |
 | **[FTI](https://www.faithtechinc.com)** | **[Process Analyst Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b32790ca95bbbff880075?utm_campaign=1067&utm_source=git)** | Olathe, KS, United States | On Site | Dec 22 |
-| **[Marketbridge](http://www.market-bridge.com)** | **[Business Analyst Intern](https://jobright.ai/jobs/info/6b2ae315fa9450e2fd07cbc0?utm_campaign=1067&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
